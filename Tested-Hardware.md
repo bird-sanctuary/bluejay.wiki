@@ -37,7 +37,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | BetaFPV AIO 20A V3 | v0.13 | 2S-4S |  |
 | BETAFPV F405 20A V4 | v0.14 | 2S | |
 | BETAFPV F722 AIO 35A | v0.14 | 4S | PAVO 30|
-| BETAFPV F4 12A AIO ELRS V2.0 (1-2S) | v0.16 | 2S | Z_H_30 firmware using blheli configurator. Bi-directional Dshot300, 48khz. Tested on 1404 6000kv motors. Worked great.  |
+| BETAFPV F4 1S 12A AIO ELRS V2.0 (1-2S) | v0.16 | 2S | Tested only on V2.0 (1-2S) board. Z_H_30 firmware using blheli configurator. Bi-directional Dshot300, 48khz. Tested on 1404 6000kv motors. Worked great.  |
 | LANRC F722HD AIO 45A| v0.14 | 4S ||
 | GEPRC F4 AIO 12A | v0.14 | 2S, 4S | Tested 4S with 48kHz PWM |
 | Happymodel DiamondF4 | v0.14 | 1S | |
