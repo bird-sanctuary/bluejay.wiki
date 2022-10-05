@@ -4,7 +4,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 
 | RTF | Bluejay Version | Cells | Notes |
 |-----|-----------------|-------|-------|
-| BetaFPV Meteor 75 | v0.16 | 1S | 96PWM, DSHOT300, Min start power increased to 1100, reflashed single motor that would not spin. |
+| BETAFPV Meteor 75 | v0.16 | 1S | 96PWM, DSHOT300, Min start power increased to 1100, reflashed single motor that would not spin. |
 | Eachine US65 Pro | v0.14 | 2S | |
 | Eachine AE65 | v0.14 | 1S | |
 | Eachine Tyro79 | v0.14 | 3S | |
@@ -14,6 +14,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | Emax Nanohawk X | v0.16 | 1s | |
 | Flywoo Explorer LR4(Analog)| v0.14 | 4S | Problems with DSHOT150, DSHOT300 works |
 | Flywoo Firefly 1S Nano Baby | v0.16 | 1S | O-H-5 ESC, 96 PWM Frequency, min start power had to be increased to get motors spinning, also see Flywoo GOKU Versatile F4 5-IN-1 below |
+| HappyModel Crux35 Analog | v0.16 | 3-4s | 48khz | Had to flash from bheli s due to rough running and hot motors. Running BlueJay and works great |
 | HappyModel Mobula6 | v0.14 | 1s | |
 | HappyModel Mobula6 ELRS| v0.14 | 1s | |
 | HappyModel Mobula7 ELRS| v0.16 | 1s | (Beginner) 96 PWM Frequency; Set Min/Max start power to maximum amounts for all motors to spin |
