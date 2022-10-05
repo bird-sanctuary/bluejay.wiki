@@ -4,6 +4,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 
 | RTF | Bluejay Version | Cells | Notes |
 |-----|-----------------|-------|-------|
+| BetaFPV Meteor 75 | v0.16 | 1S | 96PWM, DSHOT300, Min start power increased to 1100, reflashed single motor that would not spin. |
 | Eachine US65 Pro | v0.14 | 2S | |
 | Eachine AE65 | v0.14 | 1S | |
 | Eachine Tyro79 | v0.14 | 3S | |
