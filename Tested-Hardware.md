@@ -68,7 +68,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | LANRC 55A 4IN1 | v0.14 | 6S | |
 | Eachine 20A 4in1 ESC | v0.14 | 4S | 24kHz + Dshot600 - no issues, original ESC for Eachine Tyro79 |
 | Racestar RS20Ax4 | v0.13 | 2S |working|
-| Racestar RS30A | v0.14 | 4S | G-L-30 not working. Post-flashing motors do not run at all. Flashing back to blheli_s works|
+| Racestar RS30A | v0.18.1 | 4S | G-H-30, 24kHz, Dshot300 - works great|
 | Racerstar Rev35 4in1 (anniv. edition)| v0.16 | 4s | J-H-15, 24kHz, DShot 300 ok
 | SPEDIX ES30 HV 30A | v0.14 | 6S | Single ESC |
 | Flightone Bolt V1 | v0.14 | 4S | bidir ds600, 48khz. Had to flash blheli_s first - configurator wouldn't pick up ESCs. Desync on 6S, investigating |
