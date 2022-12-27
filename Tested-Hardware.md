@@ -65,7 +65,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | Mamba F40 | v0.12 | 4S | |
 | Mamba F40 Mini | v0.13 | 6S | |
 | Mamba F40 Mini | v0.16 | 6S | 24kHz, Dshot600, Motor Timing 15° |
-| Mamba F50 | 0.18 | 4S, 6S | 24kHz, 48kHz, Dshot600 |
+| Mamba F50 | v0.18 | 4S, 6S | 24kHz, 48kHz, Dshot600 |
 | LANRC 55A 4IN1 | v0.14 | 6S | |
 | Eachine 20A 4in1 ESC | v0.14 | 4S | 24kHz + Dshot600 - no issues, original ESC for Eachine Tyro79 |
 | Racestar RS20Ax4 | v0.13 | 2S |working|
