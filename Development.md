@@ -1,4 +1,16 @@
-The Bluejay source code is turned into a firmware binary using the [Keil A51 assembler](https://www.keil.com/support/man/docs/a51/).
+## Dev Setup
+This section should help you to get your development setup going.
+
+In order to debug and step through the code on hardware you will need the following:
+* [USB debugger]()
+* [ESC with easily accessible pins]() - this can be any BLHeli_S compatible ESC, the one linked has all needed pins acessible
+* [Regulated power supply]() - although this is not strictly needed, it is  highly recommended. You should set some reasonable current limit to prevent you from releasing the magic smoke should something go wrong
+
+## Software
+You will need to have windows with Simplicity Studio installed. Most of the core team develop on a Linux host and have a Windows VM running. You can download [virtual machine images of Windows 11 directly from microsoft](https://developer.microsoft.com/en-us/windows/downloads/virtual-machines/).
+
+## Building from source
+The Bluejay source code is turned into a firmware binary using the [Keil A51 assembler](https://www.keil.com/support/man/docs/a51/). This section can be used even if you don't have the full dev environment set up as described in the step above.
 
 ### Obtaining the toolchain
 To obtain the toolchain, [download the C51 package from Keil](https://www.keil.com/demo/eval/c51.htm). Run it with wine:
