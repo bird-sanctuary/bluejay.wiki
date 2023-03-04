@@ -2,6 +2,7 @@ Bluejay implements [EDT](https://github.com/bird-sanctuary/extended-dshot-teleme
 
 Betaflight 4.4.x supports this feature, it needs to be activated first (unless you are in the "Motor" Tab where it is enabled by default).
 
+## Setup
 To activate EDT in Betaflight execute the following commands in the CLI:
 
 ```
@@ -9,7 +10,10 @@ set dshot_edt=on
 save
 ```
 
-## MAKE SURE THE PROPS ARE OFF FOR THE NEXT STEPS!
+
+## Test
+
+**MAKE SURE THE PROPS ARE OFF FOR THE NEXT STEPS!**
 
 To now test it, run the following commands:
 ```
