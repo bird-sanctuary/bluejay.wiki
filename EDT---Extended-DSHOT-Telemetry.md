@@ -1,4 +1,4 @@
-Bluejay implements [EDT](https://github.com/bird-sanctuary/extended-dshot-telemetry). This allows the ESC to send additional telemetry back to the flight controller.
+Bluejay implements [EDT - external DSHOT telemetry](https://github.com/bird-sanctuary/extended-dshot-telemetry). This allows the ESC to send additional telemetry back to the flight controller.
 
 Betaflight 4.4.x supports this feature, it needs to be activated first (unless you are in the "Motor" Tab where it is enabled by default).
 
