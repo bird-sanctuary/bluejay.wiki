@@ -49,7 +49,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | Happymodel Crazybee F4 Pro 3.0 | v0.16 | 2S | |
 | Happymodel Crazybee F4 Lite | v0.16 | 1s | |
 | BetaFPV  F4 1S 12A AIO elrs| v0.14 | 1S | startup power needs increase to at least 1100 to start 1202.5 motors |
-| Flywoo GOKU Versatile F4 5-IN-1 | v0.14 | 1S | Don't flash Bluejay, it renders the ESCs useless and the motors only twitch a little. Recovery works via the C2 interface. |
+| Flywoo GOKU Versatile F4 5-IN-1 | v0.14 | 1S | Don't flash Bluejay, it renders the ESCs useless and the motors only twitch a little. Recovery works via the C2 interface. <-- this is very likely user error. If you need help, feel free joining Discord|
 | Flywoo GOKU Versatile F4 5-IN-1 | v0.16 | 1S | Didn't see the above warning but flashed 0.16 48k, converted bl_s values for 1.25 rampup. worked great |
 | Flywoo GOKU 4-in-1 BS13A | v0.16 | 4S |
 | HGLRC Zeus5 AIO | v0.14 | 1-2S | Might need startup power increase on 48kHz with 1202.5 motors, but didn't test if that solves the occasional motor-hickups on start. |
