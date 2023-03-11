@@ -24,7 +24,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | iFlight Nazgul5 V2 | v0.14 | 5s, 6s | (FPV begginer) only used the default settings. Not much of a difference, only feel smoother to me |
 | iFlight Nazgul5 V2 | v0.16 | (3s for editting settings on computer, no flight done) 4s, 5s, 6s | (FPV beginner) 48kHz default settings. Motors don't get hot with a "cinematic"/cruising flight(I was only testing my new antenna combo) |
 | iFlight Nazgul V2 | v0.14 | 6S | 48 kHz, DShot 600, 8kHz PID loop, Customized PID tuning, very spicy filter settings - no issues at all. Works pretty fine, smooth and cold motors
-| Darwin Babyape Pro| v0.16 | 3S | 48kHz, Bi-directional Dshot600(BF 4.2)  Dshot300(BF 4.3)|
+| Darwin Babyape Pro| v0.16,v0.19.2 | 3S | 48kHz, Bi-directional Dshot600(BF 4.2)  Dshot300(BF 4.3) Dshot300(BF 4.4) |
 
 ## AIOs
 
@@ -53,6 +53,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | Flywoo GOKU Versatile F4 5-IN-1 | v0.16 | 1S | Didn't see the above warning but flashed 0.16 48k, converted bl_s values for 1.25 rampup. worked great |
 | Flywoo GOKU 4-in-1 BS13A | v0.16 | 4S |
 | HGLRC Zeus5 AIO | v0.14 | 1-2S | Might need startup power increase on 48kHz with 1202.5 motors, but didn't test if that solves the occasional motor-hickups on start. |
+| HAKRC F7 AIO 40A | v0.14,v0.19.2 | 4S | 48kHz DSHOT600 |
 
 ## ESCs
 
