@@ -44,6 +44,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | LANRC F722HD AIO 45A| v0.14 | 4S ||
 | GEPRC F4 AIO 12A | v0.14 | 2S, 4S | Tested 4S with 48kHz PWM |
 | Happymodel DiamondF4 | v0.14 | 1S | |
+| Happymodel Diamond F4 FrSky V2.1 | v0.18 | 1S | Flashed with BF 4.4.0 full chip erase enabled. Dshot300. Works as expected. |
 | Happymodel Crazybee X 2.1 | v0.14 | 2S | |
 | Happymodel Crazybee F4 Pro 2.0 | v0.16 | 2S | |
 | Happymodel Crazybee F4 Pro 3.0 | v0.16 | 2S | |
