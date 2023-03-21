@@ -1,4 +1,8 @@
-This checklist is a guide for testing Bluejay
+# What are goint to test
+
+* Dynamic PWM
+* EDT safety arm
+* Improved commutation
 
 # What do we need?
 * A drone with blackbox
@@ -7,5 +11,3 @@ This checklist is a guide for testing Bluejay
 * Betaflight configurator at: https://github.com/betaflight/betaflight-configurator/pull/3262#issuecomment-1475029516
 * Blackboxviewer at: https://github.com/betaflight/blackbox-log-viewer/pull/625#issuecomment-1474845517
 
-
-* [ ] Flash release
