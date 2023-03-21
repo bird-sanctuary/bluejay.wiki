@@ -1,4 +1,4 @@
-# What are goint to test
+# What are goint to test?
 
 * Dynamic PWM
 * EDT safety arm
