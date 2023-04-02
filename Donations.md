@@ -1,0 +1,20 @@
+This project is run my a small group of volunteers in their spare time for fun. We do not make money off this in any way, on the contrary, we put some of our own money into the project to buy stuff we need for development like FCs, ESCs, Motors and tools. Often times we destroy stuff which need replacement. Sometimes manufacturers help us out by sending us stuff. Often times this does not happen at a rate we go through things.
+
+Instead of asking for money - which can be a difficult thing to handle in a team in regards to how to fairly split it (apart of coming with the overhead of management, taxes and such) - we decided to try a different approach and ask for donations in form of physical goods we need for development. We are not sure how well this will work but we want to give it a try. The idea is, that if you want to help out, you send us stuff that you have lying around and we might need or you buy things and ship them directly to us. This has a couple of upsides:
+1. You know what your donation is going towards
+2. We get what we need
+3. We don't need to handle money
+4. The goods could be purchased in the region the developer lives in, skipping import duties and such
+
+## What we need
+This section is managed by the team members. Please contact them in discord in the [#donations](https://discord.com/channels/822952715944460368/1091878764843118604) channel. Developers have the *Developer* role, so they should be easy to spot.
+
+### Daniel Mosquera
+* F722 FCs
+
+### saidinesh5
+
+### Burdalfis
+
+### stylesuxx
+
