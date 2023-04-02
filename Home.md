@@ -5,7 +5,7 @@ Bluejay runs on ESCs based on the [EFM8 Busy Bee](https://www.silabs.com/mcu/8-b
 See the [settings](Settings) page for information on how to configure Bluejay.
 
 
-### Digital protocol (DShot)
+## Digital protocol (DShot)
 
 Unlike BLHeli_S, Bluejay does not support any traditional analog PWM based protocols.
 
@@ -20,5 +20,5 @@ The following bitrates are supported:
 | 600     | `BB2 (H)`            |
 
 
-### Development
+## Development
 If you are interested in development, please join us on Discord and let us know what you are working on. We also have a [wiki page](https://github.com/bird-sanctuary/bluejay/wiki/Development) to help you get your [dev setup going](https://github.com/bird-sanctuary/bluejay/wiki/Development).
