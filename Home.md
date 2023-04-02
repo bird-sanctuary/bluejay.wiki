@@ -18,3 +18,7 @@ The following bitrates are supported:
 | 150     | `BB1 (L)`            |
 | 300     | `BB1 (L)`, `BB2 (H)` |
 | 600     | `BB2 (H)`            |
+
+
+### Development
+If you are interested in development, please join us on Discord and let us know what you are working on. We also have a [wiki page](https://github.com/bird-sanctuary/bluejay/wiki/Development) to help you get your [dev setup going](https://github.com/bird-sanctuary/bluejay/wiki/Development).
