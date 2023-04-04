@@ -1,6 +1,6 @@
 Bluejay implements [EDT - external DSHOT telemetry](https://github.com/bird-sanctuary/extended-dshot-telemetry) on open extension of the DSHOT bi-directional telemetry functionality. This allows the ESC to send additional telemetry back to the flight controller and also allows for more advanced safety features like for example to wait for en EDT-Handshake before allowing the motors to be armed.
 
-EDT provides a lot of additional information which will help you in debugging issues but also improving your tune.
+EDT provides a lot of additional information which will help you in debugging issues but also aid in improving your tune.
 
 ## How to use?
 In order to use EDT, the flight controller firmware needs to support it. If it does, Bluejay will send the EDT frames automatically.
