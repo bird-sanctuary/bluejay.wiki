@@ -1,6 +1,14 @@
-Bluejay implements [EDT - external DSHOT telemetry](https://github.com/bird-sanctuary/extended-dshot-telemetry). This allows the ESC to send additional telemetry back to the flight controller.
+Bluejay implements [EDT - external DSHOT telemetry](https://github.com/bird-sanctuary/extended-dshot-telemetry). This allows the ESC to send additional telemetry back to the flight controller and also allows for more advanced safety features like for example to wait for en EDT-Handshake before allowing the motors to be armed.
 
+EDT provides a lot of additional information which will help you in debugging issues but also improving your tune.
+
+## How to use?
+In order to use EDT, the flight controller firmware needs to support it. If it does, Bluejay will send the EDT frames automatically.
+
+### Betaflight
 Betaflight 4.4.x supports this feature, it needs to be activated first (unless you are in the "Motor" Tab where it is enabled by default).
+
+> This below information can be moved into the Betaflight Wiki
 
 ## Setup
 To activate EDT in Betaflight execute the following commands in the CLI:
