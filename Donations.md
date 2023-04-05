@@ -11,6 +11,8 @@ This section is managed by the team members. Please contact them in discord in t
 
 ### Daniel Mosquera
 * F722 FCs
+* 2207 motors
+* 2306 motors
 
 ### saidinesh5
 
