@@ -20,3 +20,6 @@ This section is managed by the team members. Please contact them in discord in t
 
 ### stylesuxx
 
+
+## What you get
+The warm feeling of having supported the developers of a project that brings you joy. Oh, also your name will show up in our list of supporters.
