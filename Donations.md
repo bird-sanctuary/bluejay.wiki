@@ -11,14 +11,15 @@ This section is managed by the team members. Please contact them in discord in t
 
 ### Daniel Mosquera
 * F722 FCs
-> * geordil - JHEMCU GF30F722-ICM F722 (1) - For testing
+*> geordil - JHEMCU GF30F722-ICM F722 (1) - For testing
 >* ??? - ??? - Spares
 * 2207 motors
 > * Ced_51 - TMotor F40 Pro III 2400KV (4 or 5x)
 > * ??? - ??? - Spares
 * 2306 motors
-> * Ced_51 - TMotor F60 Pro III 2500kv (5x +)
-> * Ced_51 - Hypetrain Grinder 2306 2450kv (5x)
+> * Ced_51 - TMotor F60 Pro III 2500kv (5x +) - Testing
+> * Ced_51 - Hypetrain Grinder 2306 2450kv (5x) - Testing
+> * ??? - ??? - Spares
 
 ### saidinesh5
 
