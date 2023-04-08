@@ -19,11 +19,11 @@ This section is managed by the team members. Please contact them in discord in t
 >* Ced_51 - Hypetrain Grinder 2306 2450kv (5x) - Testing
 >* ??? - ??? - Spares
 * Drones (no more drones needed at this moment)
->* 406FPV - Caddx Tarsier, SucceX micro stack, Xing Nano 1105 motors - Testing - Good
+>* 406FPV - Caddx Tarsier, SucceX micro stack, Xing Nano 1105 motors - Testing
 >* Miguel Juncal - F405, Sunnysky R30, Sunnysky 2305 - Testing - Motor 3 dead
 * F722 FCs (no more fcs needed at this moment)
 >* geordil - JHEMCU GF30F722-ICM F722 (1) - Testing
->* 406FPV - HGLRC Zeus F722 mini (1)
+>* 406FPV - HGLRC Zeus F722 mini (1) - Testing
 
 ### saidinesh5
 
