@@ -12,14 +12,17 @@ This section is managed by the team members. Please contact them in discord in t
 ### Daniel Mosquera
 * F722 FCs
 >* geordil - JHEMCU GF30F722-ICM F722 (1) - Testing
->* ??? - ??? - Spares
+>* 406FPV - HGLRC Zeus F722 mini (1)
 * 2207 motors
->* Ced_51 - TMotor F40 Pro III 2400KV (4 or 5x)
+>* Ced_51 - TMotor F40 Pro III 2400KV (4 or 5x) - Testing
+>* 406FPV - XING-E PRO 2207 2450 (4) - Testing
 >* ??? - ??? - Spares
 * 2306 motors
 >* Ced_51 - TMotor F60 Pro III 2500kv (5x +) - Testing
 >* Ced_51 - Hypetrain Grinder 2306 2450kv (5x) - Testing
 >* ??? - ??? - Spares
+*Drones
+>* 406FPV - Caddx Tarsier, SucceX micro stack, Xing Nano 1105 motors
 
 ### saidinesh5
 
