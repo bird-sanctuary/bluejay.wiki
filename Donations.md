@@ -18,7 +18,7 @@ This section is managed by the team members. Please contact them in discord in t
 >* Ced_51 - TMotor F60 Pro III 2500kv (5x +) - Testing
 >* Ced_51 - Hypetrain Grinder 2306 2450kv (5x) - Testing
 >* ??? - ??? - Spares
-* Drones
+* Drones (no more drones needed at this moment)
 >* 406FPV - Caddx Tarsier, SucceX micro stack, Xing Nano 1105 motors - Testing - Good
 >* Miguel Juncal - F405, Sunnysky R30, Sunnysky 2305 - Testing - Motor 3 dead
 * F722 FCs (no more fcs needed at this moment)
