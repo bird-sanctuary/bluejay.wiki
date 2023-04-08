@@ -55,6 +55,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | Flywoo GOKU 4-in-1 BS13A | v0.16 | 4S |
 | HGLRC Zeus5 AIO | v0.14 | 1-2S | Might need startup power increase on 48kHz with 1202.5 motors, but didn't test if that solves the occasional motor-hickups on start. |
 | HAKRC F7 AIO 40A | v0.14,v0.19.2 | 4S | 48kHz DSHOT600 |
+| Diatone Mamba MK1 AIO F722 FC 35A (External USB) | v0.19 | 4S | 24kHz DSHOT600 |
 
 ## ESCs
 
