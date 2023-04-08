@@ -10,11 +10,11 @@ Instead of asking for money - which can be a difficult thing to handle in a team
 This section is managed by the team members. Please contact them in discord in the [#donations](https://discord.com/channels/822952715944460368/1091878764843118604) channel. Developers have the *Developer* role, so they should be easy to spot.
 
 ### Daniel Mosquera
-* 2207 motors
+* 2207 motors (more needed)
 >* Ced_51 - TMotor F40 Pro III 2400KV (4 or 5x) - Testing
 >* 406FPV - XING-E PRO 2207 2450KV (4) - Testing
 >* ??? - ??? - Spares
-* 2306 motors
+* 2306 motors (more needed)
 >* Ced_51 - TMotor F60 Pro III 2500kv (5x +) - Testing
 >* Ced_51 - Hypetrain Grinder 2306 2450kv (5x) - Testing
 >* ??? - ??? - Spares
