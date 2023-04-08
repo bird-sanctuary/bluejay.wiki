@@ -10,9 +10,6 @@ Instead of asking for money - which can be a difficult thing to handle in a team
 This section is managed by the team members. Please contact them in discord in the [#donations](https://discord.com/channels/822952715944460368/1091878764843118604) channel. Developers have the *Developer* role, so they should be easy to spot.
 
 ### Daniel Mosquera
-* F722 FCs (no more fcs needed at this moment)
->* geordil - JHEMCU GF30F722-ICM F722 (1) - Testing
->* 406FPV - HGLRC Zeus F722 mini (1)
 * 2207 motors
 >* Ced_51 - TMotor F40 Pro III 2400KV (4 or 5x) - Testing
 >* 406FPV - XING-E PRO 2207 2450 (4) - Testing
@@ -24,6 +21,9 @@ This section is managed by the team members. Please contact them in discord in t
 * Drones
 >* 406FPV - Caddx Tarsier, SucceX micro stack, Xing Nano 1105 motors - Testing - Good
 >* Miguel Juncal - F405, Sunnysky R30, Sunnysky 2305 - Testing - Motor 3 dead
+* F722 FCs (no more fcs needed at this moment)
+>* geordil - JHEMCU GF30F722-ICM F722 (1) - Testing
+>* 406FPV - HGLRC Zeus F722 mini (1)
 
 ### saidinesh5
 
