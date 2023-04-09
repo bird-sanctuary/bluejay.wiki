@@ -9,8 +9,8 @@ Instead of asking for money - which can be a difficult thing to handle in a team
 ## What we need
 This section is managed by the team members. Please contact them in discord in the [#donations](https://discord.com/channels/822952715944460368/1091878764843118604) channel. Developers have the *Developer* role, so they should be easy to spot.
 
-### Daniel Mosquera (1 set needed)
-* 2207 motors (1 more set needed)
+### Daniel Mosquera (motors needed)
+* 2207 motors (1 set needed)
 >* Ced_51 - TMotor F40 Pro III 2400KV (4 or 5x) - Testing
 >* RabbitAmbulance - T-Motor Velox V2207 V2.0 2550 Kv - Testing
 >* ??? - ??? - Spares
