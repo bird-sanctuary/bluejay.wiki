@@ -9,7 +9,7 @@ Instead of asking for money - which can be a difficult thing to handle in a team
 ## What we need
 This section is managed by the team members. Please contact them in discord in the [#donations](https://discord.com/channels/822952715944460368/1091878764843118604) channel. Developers have the *Developer* role, so they should be easy to spot.
 
-### Daniel Mosquera
+### Daniel Mosquera (4s motors needes)
 * 2207 motors (more needed)
 >* Ced_51 - TMotor F40 Pro III 2400KV (4 or 5x) - Testing
 >* ??? - ??? - Spares
