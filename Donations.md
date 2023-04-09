@@ -21,7 +21,7 @@ This section is managed by the team members. Please contact them in discord in t
 * Motors (no more motors in these categories are needed)
 >* BetaFPV - 1102 18000kv (4) - Workbench testing
 >* BetaFPV - 1103 11000kv (4) - Workbench testing
->* BetaFPV - 0202SE 19500kv (4) - On Megablast testing kwad
+>* BetaFPV - 0802SE 19500kv (4) - On Megablast testing kwad
 >* 406FPV - XING-E PRO 2207 1900KV (4) - Testing
 * Drones (no more drones needed at this moment)
 >* 406FPV - PinkSanchez - Caddx Tarsier, SucceX micro stack, Xing Nano 1105 motors - Testing
