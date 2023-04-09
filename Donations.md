@@ -12,16 +12,16 @@ This section is managed by the team members. Please contact them in discord in t
 ### Daniel Mosquera
 * 2207 motors (more needed)
 >* Ced_51 - TMotor F40 Pro III 2400KV (4 or 5x) - Testing
->* 406FPV - XING-E PRO 2207 2450KV (4) - Testing
 >* ??? - ??? - Spares
 * 2306 motors (more needed)
 >* Ced_51 - TMotor F60 Pro III 2500kv (5x +) - Testing
 >* Ced_51 - Hypetrain Grinder 2306 2450kv (5x) - Testing
 >* ??? - ??? - Spares
-* Other categories of motors (no more motors in these categories are needed)
+* Motors (no more motors in these categories are needed)
 >* BetaFPV - 1102 18000kv (4) - Workbench testing
 >* BetaFPV - 1103 11000kv (4) - Workbench testing
 >* BetaFPV - 0202SE 19500kv (4) - On Megablast testing kwad
+>* 406FPV - XING-E PRO 2207 2450KV (4) - Testing
 * Drones (no more drones needed at this moment)
 >* 406FPV - PinkSanchez - Caddx Tarsier, SucceX micro stack, Xing Nano 1105 motors - Testing
 >* BetaFPV - Meteor85 - Meteor 85 - Testing
