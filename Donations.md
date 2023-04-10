@@ -9,8 +9,8 @@ Instead of asking for money - which can be a difficult thing to handle in a team
 ## What we need
 This section is managed by the team members. Please contact them in discord in the [#donations](https://discord.com/channels/822952715944460368/1091878764843118604) channel. Developers have the *Developer* role, so they should be easy to spot.
 
-### Daniel Mosquera (motors needed)
-* 2306 4s motors (1 set needed)
+### Daniel Mosquera
+* 2306 4s motors (no more 2306 4s motors needed)
 >* Ced_51 - TMotor F60 Pro III 2500kv (5x +) - Testing
 >* Ced_51 - Hypetrain Grinder 2306 2450kv (5x) - Testing
 >* ??? - ??? - Spares
