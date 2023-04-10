@@ -10,14 +10,14 @@ Instead of asking for money - which can be a difficult thing to handle in a team
 This section is managed by the team members. Please contact them in discord in the [#donations](https://discord.com/channels/822952715944460368/1091878764843118604) channel. Developers have the *Developer* role, so they should be easy to spot.
 
 ### Daniel Mosquera (motors needed)
-* 2207 motors (1 set needed)
->* Ced_51 - TMotor F40 Pro III 2400KV (4 or 5x) - Testing
->* RabbitAmbulance - T-Motor Velox V2207 V2.0 2550 Kv - Testing
->* ??? - ??? - Spares
-* 2306 motors (1 set needed)
+* 2306 4s motors (1 set needed)
 >* Ced_51 - TMotor F60 Pro III 2500kv (5x +) - Testing
 >* Ced_51 - Hypetrain Grinder 2306 2450kv (5x) - Testing
 >* ??? - ??? - Spares
+* 2207 4s motors (no more 2207 4s motors needed)
+>* Ced_51 - TMotor F40 Pro III 2400KV (4 or 5x) - Testing
+>* RabbitAmbulance - T-Motor Velox V2207 V2.0 2550 Kv - Testing
+>* belrik - T-Motor Velox V2207 V2.0 2750 Kv - Testing
 * Motors (no more motors in these categories are needed)
 >* BetaFPV - 1102 18000kv (4) - Workbench testing
 >* BetaFPV - 1103 11000kv (4) - Workbench testing
