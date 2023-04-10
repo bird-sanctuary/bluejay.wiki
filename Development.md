@@ -45,3 +45,15 @@ or a specific target if you chose to:
     ./build.sh -l A -m H -d 0 -p 96
 
 If a specific target is chosen, all parameters need to be provided: layout, MCU, deadtime, and PWM.
+
+## Hardware setup
+
+Here you can check the hw setup we use to develop Bluejay.
+
+![IMG_20230410_223020](https://user-images.githubusercontent.com/2889851/231006250-add89b05-1c72-4e6f-a0e8-10f50cfe4535.jpg)
+![IMG_20230410_223028](https://user-images.githubusercontent.com/2889851/231006262-b910c54c-ca61-4f3f-8b6b-5700309881c2.jpg)
+![IMG_20230410_223034](https://user-images.githubusercontent.com/2889851/231006304-19c66b89-5be6-4564-963d-f6d54aaf3b45.jpg)
+![IMG_20230410_223048](https://user-images.githubusercontent.com/2889851/231006340-6d1048f3-7dfe-43e2-9bd1-8bd289c89c2c.jpg)
+![IMG_20230410_234406](https://user-images.githubusercontent.com/2889851/231006369-3b46b913-7c3b-4a0e-8d2a-5c09f37b30c5.jpg)
+
+
