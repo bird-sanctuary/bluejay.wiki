@@ -13,7 +13,6 @@ This section is managed by the team members. Please contact them in discord in t
 * 2306 4s motors (no more 2306 4s motors needed)
 >* Ced_51 - TMotor F60 Pro III 2500kv (5x +) - Testing
 >* Ced_51 - Hypetrain Grinder 2306 2450kv (5x) - Testing
->* ??? - ??? - Spares
 * 2207 4s motors (no more 2207 4s motors needed)
 >* Ced_51 - TMotor F40 Pro III 2400KV (4 or 5x) - Testing
 >* RabbitAmbulance - T-Motor Velox V2207 V2.0 2550 Kv - Testing
