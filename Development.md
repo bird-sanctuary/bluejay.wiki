@@ -48,10 +48,16 @@ If a specific target is chosen, all parameters need to be provided: layout, MCU,
 
 ## Hardware setup
 
-Here you can check the hw setup we use to develop Bluejay.
+Here you can check hw setups we use to develop Bluejay.
 
+LANRC setup
 ![IMG_20230410_234406](https://user-images.githubusercontent.com/2889851/231006369-3b46b913-7c3b-4a0e-8d2a-5c09f37b30c5.jpg)
 ![IMG_20230410_223020](https://user-images.githubusercontent.com/2889851/231006250-add89b05-1c72-4e6f-a0e8-10f50cfe4535.jpg)
 ![IMG_20230410_223028](https://user-images.githubusercontent.com/2889851/231006262-b910c54c-ca61-4f3f-8b6b-5700309881c2.jpg)
 ![IMG_20230410_223034](https://user-images.githubusercontent.com/2889851/231006304-19c66b89-5be6-4564-963d-f6d54aaf3b45.jpg)
 ![IMG_20230410_223048](https://user-images.githubusercontent.com/2889851/231006340-6d1048f3-7dfe-43e2-9bd1-8bd289c89c2c.jpg)
+
+Favourite setup
+![IMG_20230411_191150](https://user-images.githubusercontent.com/2889851/231239809-32dab722-a844-4dc4-95f3-8d0361c26c8b.jpg)
+![IMG_20230411_191202](https://user-images.githubusercontent.com/2889851/231239844-62447e9c-518f-44bb-b1d2-7d3ff6275234.jpg)
+![IMG_20230411_191212](https://user-images.githubusercontent.com/2889851/231239876-09e138e1-d790-4a63-ba74-cec707e011ef.jpg)
