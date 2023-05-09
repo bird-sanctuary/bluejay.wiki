@@ -15,7 +15,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | Emax Nanohawk X | v0.16 | 1s | |
 | Flywoo Explorer LR4(Analog)| v0.14 | 4S | Problems with DSHOT150, DSHOT300 works |
 | Flywoo Firefly 1S Nano Baby | v0.16 | 1S | O-H-5 ESC, 96 PWM Frequency, min start power had to be increased to get motors spinning, also see Flywoo GOKU Versatile F4 5-IN-1 below |
-| Flywoo Firefly 2S Nano Baby 20 | v0.19.2 | 1S | O-H-5 ESC, 96 PWM Frequency, min start power had to be increased to get motors spinning, Demag compensation had to be set to high or motors would stop above half throttle |
+| Flywoo Firefly 2S Nano Baby 20 | v0.19.2 | 2S | 96 PWM Frequency, min start power had to be increased to get motors spinning, Demag compensation had to be set to high or motors would stop above half throttle |
 | HappyModel Crux35 Analog | v0.16 | 3-4s | 48khz, Had to flash from bheli s due to rough running and hot motors. Running BlueJay defaults and works great |
 | HappyModel Mobula6 | v0.14 | 1s | |
 | HappyModel Mobula6 ELRS| v0.14 | 1s | |
