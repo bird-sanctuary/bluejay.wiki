@@ -9,6 +9,18 @@ In order to debug and step through the code on hardware you will need the follow
 ## Software
 You will need to have windows with Simplicity Studio installed. Most of the core team develop on a Linux host and have a Windows VM running. You can download [virtual machine images of Windows 11 directly from microsoft](https://developer.microsoft.com/en-us/windows/downloads/virtual-machines/).
 
+## Urls with information about Bluejay/Blheli_s/SimonK technology
+
+https://www.embedded.com/designing-a-mcu-driven-permanent-magnet-bldc-motor-controller-part-1/
+
+https://www.embedded.com/designing-a-mcu-driven-permanent-magnet-bldc-motor-controller-part-2/
+
+https://www.embedded.com/designing-a-mcu-driven-permanent-magnet-bldc-motor-controller-part-3/
+
+https://www.st.com/resource/en/application_note/an1946-sensorless-bldc-motor-control-and-bemf-sampling-methods-with--st7mc-stmicroelectronics.pdf
+
+https://www.mouser.com/pdfDocs/AN13000.pdf
+
 ## Building from source
 The Bluejay source code is turned into a firmware binary using the [Keil A51 assembler](https://www.keil.com/support/man/docs/a51/). This section can be used even if you don't have the full dev environment set up as described in the step above.
 
