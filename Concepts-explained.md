@@ -14,4 +14,10 @@ Bluejay/Blheli_S hardware uses center aligned PWM, so deadtime is inserted at th
 
 # PWM resolution and Deadtime
 
+Bluejay/Blheli_S takes system clock 24,5Mhz as PCA (Programmable Counter Array, used to generate PWM signal) clock source. This peripheral has several bit resoultion options to generate PWM waveforms. When choosing 8bit resolution PCA is capable of producing a 96Khz waveform, when choosing 9bit PCA produces a 48khz waveform and when using 10bit it produces a 24khz waveform.
 
+Bluejay/Blheli_S uses 1/24500000 seconds (20,4us) units to configure deadtime, so deatime values are directly substracted to PWM duty producing an effective PWM duty equals to duty - deadtime.
+
+For this reason the effective resolution is PWM resolution minus deadtime. For example, when using 96khz frequency 8bit resolution is used. If for example we have a 40 deadtime esc the effective resolution is 256 - 40. This is over 15% resolution diluded simply because of deadtime.
+
+This loss of resolution is what causes issues when starting motors in Bluejay using high frequency PWM and ESCs with high deadtimes. PWM deadtime can be corrected, but Bluejay runs in EFM8BB21 8bit MCU, that is not able to do calculations fast enough to implement this correction.
