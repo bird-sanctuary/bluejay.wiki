@@ -1,4 +1,4 @@
-#Deadtime
+# Deadtime
 
 Bluejay/Blheli_S hardware modulates motor windings voltage using a pwm waveform. When a phase being is switched it is driving a pwm signal to a half bridge arm (Q1 in the image below) and a complementary pwm to the same half bridge leg (Q2 below):
 
@@ -8,10 +8,10 @@ Switching doesn't happen immediately so Q1 and Q2 cannot be driven with pwm and 
 
 Every mosfet model in the market has its own deadtime value. Manufacturers mount always the same mosfet model in their ESCs. For this reason each ESC model in the market has it's own deadtime for the whole ESC part.
 
-#PWM cycle and Deadtime
+# PWM cycle and Deadtime
 
 Bluejay/Blheli_S hardware uses center aligned PWM, so deadtime is inserted at the beginning and the end of the PWM duty. This way Deadtime is substracted to PWM duty. For example, if the necessary deadtime takes 816us and PWM duty takes 4000us this deadtime will reduce effective PWM by about a 20%, what means that until duty is below 20% the effective duty is 0.
 
-#PWM resolution and Deadtime
+# PWM resolution and Deadtime
 
 
