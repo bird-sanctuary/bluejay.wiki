@@ -7,7 +7,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | BETAFPV Meteor 75 | v0.16 | 1S | 96PWM, DSHOT300, Min start power increased to 1100, reflashed single motor that would not spin. |
 | BETAFPV Meteor 65 Pro (2022) | v0.18.1 | 1S | 96kHz |
 | Eachine US65 Pro | v0.14 | 2S | |
-| Eachine AE65 | v0.14 | 1S | |
+| Eachine AE65 | v0.14/v0.19.2 | 1S | 48kHz (v0.19), min star power increased to 1100 |
 | Eachine Tyro79 | v0.14 | 3S | |
 | Emax TinyhawkS/2| v0.14 | 1S-2S | |
 | Emax Tinyhawk II Freestyle | v0.14 | 2S | 48kHz + DSHOT300 + 4kHz Gyro + 4kHz PID Loop|
