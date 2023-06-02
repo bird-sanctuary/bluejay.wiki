@@ -12,6 +12,8 @@ Every mosfet model in the market has its own deadtime value. Manufacturers mount
 
 Bluejay/Blheli_S hardware uses center aligned PWM, so deadtime is inserted at the beginning and the end of the PWM duty. This way Deadtime is substracted to PWM duty. For example, if the necessary deadtime takes 816us and PWM duty takes 4000us this deadtime will reduce effective PWM by about a 20%, what means that until duty is below 20% the effective duty is 0.
 
+![imagen](https://github.com/bird-sanctuary/bluejay/assets/2889851/0f9b1fee-10c2-48f0-a22f-3eadc2708272)
+
 # PWM resolution and Deadtime
 
 Bluejay/Blheli_S takes system clock 49Mhz as PCA (Programmable Counter Array, used to generate PWM signal) clock source. This peripheral has several bit resoultion options to generate PWM waveforms. When choosing 8bit resolution PCA is capable of producing a 96Khz waveform, when choosing 9bit PCA produces a 48khz waveform and when using 10bit it produces a 24khz waveform.
