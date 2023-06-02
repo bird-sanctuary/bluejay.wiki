@@ -1,6 +1,6 @@
 # Deadtime
 
-Bluejay/Blheli_S hardware modulates motor windings voltage using a pwm waveform. When a phase being is switched it is driving a pwm signal to a half bridge arm (Q1 in the image below) and a complementary pwm to the same half bridge leg (Q2 below):
+Bluejay/Blheli_S hardware modulates motor windings voltage using a pwm waveform. When a phase is being switched it is driving a pwm signal to a half bridge arm (Q1 in the image below) and a complementary pwm to the same half bridge leg (Q2 below):
 
 ![imagen](https://github.com/bird-sanctuary/bluejay/assets/2889851/3a6a03e9-cd7e-4b20-91fb-5fad78c1f055)
 
