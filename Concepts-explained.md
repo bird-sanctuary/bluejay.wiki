@@ -6,7 +6,7 @@ Bluejay hardware modulates motor windings voltage using a pwm waveform. When a p
 
 Switching doesn't happen immediately so Q1 and Q2 cannot be driven with pwm and complementary pwm respectively at the same time, otherwise there would be a short moment in time when Q1 and Q2 might be open at the same time letting current go directly between VCC and GND (shoot throught). For this reason BLDC ESCs insert a time between the commutation of Q1 and Q2 called deadtime. Inserting deadtime prevents shoot throught.
 
-Every mosfet model in the market has its own deadtime value. Manufacturers mount always the same mosfet model in their ESCs. For this reason each ESC model in the market has it's own deadtime for the whole ESC part.
+Every mosfet model in the market has its own deadtime value. Manufacturers try to mount always mosfets with the same deadtimes in their ESCs. For this reason each ESC model in the market has it's own deadtime for the whole ESC part.
 
 # PWM cycle and Deadtime
 
