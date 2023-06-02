@@ -16,7 +16,7 @@ Bluejay hardware uses center aligned PWM, so deadtime is inserted at the beginni
 
 # PWM resolution and Deadtime
 
-Bluejay takes system clock 49Mhz as PCA (Programmable Counter Array, used to generate PWM signal) clock source. This peripheral has several bit resoultion options to generate PWM waveforms. When choosing 8bit resolution PCA is capable of producing a 96Khz waveform, when choosing 9bit PCA produces a 48khz waveform and when using 10bit it produces a 24khz waveform.
+Bluejay takes system clock 49Mhz as PCA (Programmable Counter Array, used to generate PWM signal) clock source. This peripheral has several bit resolution options to generate PWM waveforms. When choosing 8bit resolution PCA is capable of producing a 96Khz waveform, when choosing 9bit PCA produces a 48khz waveform and when using 10bit it produces a 24khz waveform.
 
 Bluejay uses 1/49000000 seconds (20,4ns) units to configure deadtime, so deatime values are directly substracted to PWM duty producing an effective PWM duty equals to duty - deadtime.
 
