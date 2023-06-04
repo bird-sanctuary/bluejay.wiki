@@ -30,11 +30,11 @@ For this reason the **effective resolution is PWM resolution minus deadtime**. F
 
 This loss of resolution is what causes issues when starting motors in Bluejay using high frequency PWM and ESCs with high deadtimes. PWM deadtime can be corrected, but Bluejay runs in EFM8BB21 8bit MCU, that is not able to do calculations fast enough to implement this correction.
 
-#Glossary
+# Glossary
 ## Duty cycle
-The duty cycle is the duration of the signal being in high state. Often times this is also referenced as percentage of a duty cycle.
+The duty cycle is the duration of the PWM signal being in high state. Often times this is also referenced as percentage of a duty cycle.
 
 > Example: Duty cycle of 20% means the signal is high for the first 20% of the PWM period.
 
 ## Period
-The duration of a PWM period. On 24kHz this is equal to 41.67us.
+The duration of a PWM period. On 24kHz this is equal to 41.67us. 
