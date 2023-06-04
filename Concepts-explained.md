@@ -14,7 +14,7 @@ Every mosfet model on the market has its own deadtime value. Manufacturers alway
 
 Bluejay hardware uses center aligned PWM, so deadtime is inserted at the beginning and the end of the PWM duty cycle. This way Deadtime is substracted from the actual PWM duty cycle.
 
-> For example: If the necessary deadtime is 816us and a PWM duty cycle takes 4000us this deadtime will reduce effective PWM by about a 20%, which means that until duty is below 20% the effective duty is 0.
+> For example: If the necessary deadtime is 816us and a PWM duty cycle takes 4000us this deadtime will reduce effective PWM by about a 20%, which means that until duty is above 20% the effective duty is still 0.
 
 ![imagen](https://github.com/bird-sanctuary/bluejay/assets/2889851/0f9b1fee-10c2-48f0-a22f-3eadc2708272)
 
