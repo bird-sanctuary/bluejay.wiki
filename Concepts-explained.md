@@ -39,9 +39,10 @@ Every MOSFET model on the market has its own deadtime value. Manufacturers alway
 
 # PWM duty cycle and Deadtime
 
-Bluejay hardware uses center aligned PWM, so deadtime is inserted at the beginning and the end of the PWM duty.
+Bluejay hardware uses center aligned PWM, so deadtime is inserted at the beginning and at the end of the PWM duty.
+Normally CEX0 and CEX1 outputs have opposite polarity. This is the way Bluejay implements complementary PWM.
 
-> For example: If the necessary deadtime is 816us and a PWM period takes 4000us this deadtime will reduce effective PWM by about a 20%, which means that until the PWM duty cycle is above 20% the effective duty cycle is still 0.
+> For example, let CEX0 be connected to the half bridge arm and CEX1 be connected to the half bridge leg, also let CEX0 output inverted, and CEX1 not inverted. Initially CEX0 is opening the half bridge arm and CEX1 is closing the leg. Then CEX1 opens the leg and after the deadtime CEX0 closes the arm. After duty CEX0 opens the arm and after the deadtime CEX1 closes the leg.
 
 ![imagen](https://github.com/bird-sanctuary/bluejay/assets/2889851/0f9b1fee-10c2-48f0-a22f-3eadc2708272)
 
