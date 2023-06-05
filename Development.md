@@ -73,3 +73,42 @@ Favourite setup
 ![IMG_20230411_191150](https://user-images.githubusercontent.com/2889851/231239809-32dab722-a844-4dc4-95f3-8d0361c26c8b.jpg)
 ![IMG_20230411_191202](https://user-images.githubusercontent.com/2889851/231239844-62447e9c-518f-44bb-b1d2-7d3ff6275234.jpg)
 ![IMG_20230411_191212](https://user-images.githubusercontent.com/2889851/231239876-09e138e1-d790-4a63-ba74-cec707e011ef.jpg)
+
+## Source code comments
+Types of comments:
+* Inline comment - starts at char 35 if possible, prefixed with a single `;`
+```asm
+    clr ACAB                       ; Comment comes here and relates to this line only
+```
+* Banner comments in header of a file and to describe a section in great detail should have the following format:
+```asm
+;**** **** **** **** **** **** **** **** **** **** **** **** ****
+;
+; HEADLINE
+;
+; DESCRIPTION 1
+; DESCRIPTION 2
+;
+;**** **** **** **** **** **** **** **** **** **** **** **** ****
+```
+* Headlines should help  to quickly scan the code and group it into logical sections - only one line:
+
+``` asm
+;**** **** **** **** **** **** **** **** **** **** **** **** ****
+; HEADLINE
+;**** **** **** **** **** **** **** **** **** **** **** **** ****
+```
+
+* Label descriptors should be one or multiple lines of comments to describe the label in more detail
+```asm
+; A short description to provide more context to the label
+label:
+    ....
+```
+
+* Line descriptors should explain what the following line(s) do, it should be aligned with the next line
+```asm
+play_beep_melody_loop:
+    ; Read current location at Eep_Pgm_Beep_Melody to Temp4...
+    clr  A
+```
