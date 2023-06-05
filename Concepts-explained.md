@@ -1,3 +1,30 @@
+# PWM resolution
+
+Bluejay drives PWM by the EFM8BBxx PCA0 peripheral. PCA0 timebase is taken from 49Mhz system clock. PCA0 is capable of 8/9/10/11 and 16bit resolution PWM modes. Current Bluejay implementation makes use of 8, 9, and 10bit PWM modes. PWM frequency of each module is limited by the following formula:
+
+PWMfreq = 49000000 / max_resolution_value
+
+So when:
+* 10bit is used PWMfreq = 49000000/1024 = 24khz
+* 9bit is used PWMfreq = 49000000/512 = 48khz
+* 8bit is used PWMfreq = 49000000/256 = 96khz
+
+
+# RC pulse input
+
+RC pulse input AKA rcpulse is received by a DSHOT frame:
+https://brushlesswhoop.com/dshot-and-bidirectional-dshot/
+
+rcpulse in DSHOT frame is a 11bit resolution value from 0 to 2047. Values from 0 to 47 inclusive are reserved for dshot commands, so effective values are the ones between 48 to 2047, that are recoded to 0 to 1999. When using bidirectional 3D mode recoded values from 0 to 999 are used for forward direction and values from 1000 to 1999 are used for reverse direction. When using normal mode values from 0 to 1999 are used for forward direction.
+
+11bit rcpulse is transformed depending on bidirectional 3D mode or normal mode is configured so when:
+* 10bit 24khz frequency and bidirectional 3D mode is used, the 0-999 and 1000-1999 rcpulse are scaled to a 0-1023 PWM value
+* 9bit 48khz frequency and bidirectional 3D mode is used, the 0-999 and 1000-1999 rcpulse are scaled to a 0-511 PWM value
+* 8bit 96khz frequency and bidirectional 3D mode is used, the 0-999 and 1000-1999 rcpulse are scaled to a 0-255 PWM value
+* 10bit 24khz frequency and normal mode is used, the 0-1999 rcpulse is scaled to a 0-1023 PWM value
+* 9bit 48khz frequency and normal mode is used, the 0-1999 rcpulse is scaled to a 0-511 PWM value
+* 8bit 96khz frequency and normal mode is used, the 0-1999 rcpulse is scaled to a 0-255 PWM value
+
 # Deadtime
 
 Bluejay hardware modulates motor windings voltage using a PWM waveform. When a phase is being switched it is driving a PWM signal to a half bridge arm (Q1 in the image below) and a complementary PWM to the same half bridge leg (Q2 below):
