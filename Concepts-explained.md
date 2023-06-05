@@ -5,10 +5,11 @@ Bluejay drives PWM by the EFM8BBxx PCA0 peripheral. PCA0 timebase is taken from 
 PWMfreq = 49000000 / max_resolution_value
 
 So when:
-* 10bit is used PWMfreq = 49000000/1024 = 24khz
-* 9bit is used PWMfreq = 49000000/512 = 48khz
-* 8bit is used PWMfreq = 49000000/256 = 96khz
+* 10bit is used PWMfreq = 49000000/(2 * 1024) = 24khz
+* 9bit is used PWMfreq = 49000000/(2 * 512) = 48khz
+* 8bit is used PWMfreq = 49000000/(2 * 256) = 96khz
 
+> Notice: Factor 2 is used because of center aligned PWM is used in Bluejay for deadtime insertion.
 
 # RC pulse input
 
