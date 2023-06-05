@@ -72,6 +72,12 @@ The duration of a PWM period. On 24kHz this is equal to 41.67us.
 
 ## Half bridge
 
+![imagen](https://github.com/bird-sanctuary/bluejay/assets/2889851/2f2645b1-1c46-4f40-b1c0-aacb4545e3f8)
+
 ## Arm
 
+High side switch or Q3 in half bridge capture.  
+
 ## Leg
+
+Low side switch or Q4 in half bridge capture.  
