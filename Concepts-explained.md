@@ -31,7 +31,7 @@ Bluejay hardware modulates motor windings voltage using a PWM waveform. When a p
 
 ![imagen](https://github.com/bird-sanctuary/bluejay/assets/2889851/3a6a03e9-cd7e-4b20-91fb-5fad78c1f055)
 
-Switching does not happen immediately so Q1 and Q2 cannot be driven with PWM and complementary PWM respectively at the same time, otherwise there would be a short moment in time when Q1 and Q2 might be open at the same time letting current go directly between VCC and GND (shoot throught). For this reason BLDC ESCs insert a time between the commutation of Q1 and Q2 called deadtime.
+Half bridge switching does not happen immediately so Q1 and Q2 cannot be driven with PWM and complementary PWM respectively at the same time, otherwise there would be a short moment in time when Q1 and Q2 might be open at the same time letting current go directly between VCC and GND (shoot throught). For this reason BLDC ESCs insert a time between the commutation of Q1 and Q2 called deadtime.
 
 > Inserting deadtime prevents shoot through (shorting VCC and GND).
 
