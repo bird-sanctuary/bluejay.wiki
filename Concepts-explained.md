@@ -57,7 +57,7 @@ Bluejay uses the system clock of 49Mhz as PCA (Programmable Counter Array, used 
 >* 5 at 48khz
 >* 2 at 96khz
 >
-> But what happens to deadtime? For the same time a 24khz frequency cycle takes there are 2 48khz cycles and 4 96khz cycles.
+> But what happens to deadtime? For the same time a 24khz frequency cycle takes there are 2 x 48khz cycles and 4 x 96khz cycles.
 > In a 24khz frequency a deadtime is inserted at the beginning of the duty and one at the end of the duty, on the other hand when using 48khz frequency in the same timespan 4 deadtimes are inserted, and when using 96khz frequency in the same timespan as a 24khz cycle 8 deadtimes are inserted. This results in more freewheeling and more time for coil power disipation, so even if you apply the same power at 96khz than 24khz you are disipating 4 times the power by deadtimes.
 
 # Glossary
