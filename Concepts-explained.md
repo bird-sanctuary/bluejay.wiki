@@ -69,3 +69,9 @@ The duty cycle is the duration of the PWM signal being in high state. Often time
 
 ## Period
 The duration of a PWM period. On 24kHz this is equal to 41.67us. 
+
+## Half bridge
+
+## Arm
+
+## Leg
