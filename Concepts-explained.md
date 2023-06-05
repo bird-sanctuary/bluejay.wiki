@@ -39,10 +39,10 @@ Every MOSFET model on the market has its own deadtime value. Manufacturers alway
 
 # PWM duty cycle and Deadtime
 
-Bluejay hardware uses center aligned PWM, so deadtime is inserted at the beginning and at the end of the PWM duty.
+Bluejay hardware uses center aligned PWM, so deadtime is inserted at the beginning and at the end of the PWM duty cycle.
 Normally CEX0 and CEX1 outputs have opposite polarity. This is the way Bluejay implements complementary PWM.
 
-> For example, let CEX0 be connected to the half bridge arm and CEX1 be connected to the half bridge leg, also let CEX0 output inverted, and CEX1 not inverted. Initially CEX0 is opening the half bridge arm and CEX1 is closing the leg. Then CEX1 opens the leg and after the deadtime CEX0 closes the arm. After duty CEX0 opens the arm and after the deadtime CEX1 closes the leg.
+> For example, let CEX0 be connected to the half bridge arm and CEX1 be connected to the half bridge leg, also let CEX0 output inverted, and CEX1 not inverted. Initially CEX0 is opening the half bridge arm and CEX1 is closing the leg. Then CEX1 opens the leg and after the deadtime CEX0 closes the arm. After duty cycle CEX0 opens the arm and after the deadtime CEX1 closes the leg.
 
 ![imagen](https://github.com/bird-sanctuary/bluejay/assets/2889851/0f9b1fee-10c2-48f0-a22f-3eadc2708272)
 
@@ -52,13 +52,13 @@ Bluejay uses the system clock of 49Mhz as PCA (Programmable Counter Array, used 
 
 > For example suppose that a motor can be started when rcpulse is 20 at 24khz. Remember that rcpulse is a 11bit value between 0-1999 (we previously removed the DSHOT command range), so when converting it to a 10 bit value the resulting pwm value is 10. Now for example think that instead of using 48khz instead. In this case the resulting PWM value is 5. When using 96khz pwm the resulting pwm value is even smaller, it is 2.
 >
-> In summary for a 20 rcpulse we have a resulting PWM duty of:
+> In summary for a 20 rcpulse we have a resulting PWM duty cycle of:
 >* 10 at 24khz
 >* 5 at 48khz
 >* 2 at 96khz
 >
 > ~~But what happens to deadtime? For the same time a 24khz frequency cycle takes there are 2 x 48khz cycles and 4 x 96khz cycles.~~
-> ~~In a 24khz frequency a deadtime is inserted at the beginning of the duty and one at the end of the duty, on the other hand when using 48khz frequency in the same timespan 4 deadtimes are inserted, and when using 96khz frequency in the same timespan as a 24khz cycle 8 deadtimes are inserted. This results in more freewheeling and more time for coil power disipation, so even if you apply the same power at 96khz than 24khz you are disipating 4 times the power by deadtimes.~~
+> ~~In a 24khz frequency a deadtime is inserted at the beginning of the duty cycle and one at the end of the duty cycle, on the other hand when using 48khz frequency in the same timespan 4 deadtimes are inserted, and when using 96khz frequency in the same timespan as a 24khz cycle 8 deadtimes are inserted. This results in more freewheeling and more time for coil power disipation, so even if you apply the same power at 96khz than 24khz you are disipating 4 times the power by deadtimes.~~
 > ~~So when increasing frequency we lose some power because of reducing resolution, coil energization is spreaded along time and deadtime insertion allows to disipate previously injected coil power.~~
 
 # Glossary
