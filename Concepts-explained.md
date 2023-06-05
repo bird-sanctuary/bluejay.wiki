@@ -50,13 +50,12 @@ Normally CEX0 and CEX1 outputs have opposite polarity. This is the way Bluejay i
 
 Bluejay uses the system clock of 49Mhz as PCA (Programmable Counter Array, used to generate PWM signal) clock source. This peripheral has several bit resolution options to generate PWM waveforms. When choosing 8bit resolution the PCA is capable of producing a 96Khz waveform, when choosing 9bit, the PCA produces a 48khz waveform and when using 10bit it produces a 24khz waveform.
 
-Bluejay uses `1/49000000` seconds (20,4ns) units to configure deadtime, so deatime values are directly substracted to PWM duty producing an effective PWM duty equals to `duty - deadtime`.
+> For example suppose that a motor can be started when rcpulse is 20 at 24khz. Remember that rcpulse is a 11bit value between 0-1999 (we previously removed the DSHOT command range), so when converting it to a 10 bit value the resulting pwm value is 10. Now for example think that instead of using 48khz instead. In this case the resulting PWM value is 5. When using 96khz pwm the resulting pwm value is even smaller, it is 2.
 
-> For example: The Layout O-H-5 indiciates a dead-time of 5 units, so `20.4 * 5 = 102ns`.
-
-For this reason the **effective resolution is PWM resolution minus deadtime**. For example, when using 96khz frequency 8bit resolution is used. If we have a 40 deadtime ESC the effective resolution is 256 - 40. This is over 15% resolution diluted simply because of the deadtime.
-
-This loss of resolution is what causes issues when starting motors in Bluejay using high frequency PWM and ESCs with high deadtimes. PWM deadtime can be corrected, but Bluejay runs in EFM8BB21 8bit MCU, that is not able to do calculations fast enough to implement this correction.
+> In summary for a 20 rcpulse we have a resulting PWM duty of:
+>* 10 at 24khz
+>* 5 at 48khz
+>* 2 at 96khz 
 
 # Glossary
 ## Duty cycle
