@@ -9,7 +9,7 @@ So when:
 * 9bit is used PWMfreq = 49000000/(2 * 512) = 48khz
 * 8bit is used PWMfreq = 49000000/(2 * 256) = 96khz
 
-> Notice: Factor 2 is used because of center aligned PWM is used in Bluejay for deadtime insertion.
+> Notice: Factor 2 is used because of center aligned PWM is used in Bluejay for deadtime insertion. Check below.
 
 # RC pulse input
 
