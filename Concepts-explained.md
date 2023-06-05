@@ -72,6 +72,7 @@ The duration of a PWM period. On 24kHz this is equal to 41.67us.
 
 ## Half bridge
 
+Mosfet configuration composed by a high side switch (AKA arm) and a low side switch (AKA leg).
 ![imagen](https://github.com/bird-sanctuary/bluejay/assets/2889851/2f2645b1-1c46-4f40-b1c0-aacb4545e3f8)
 
 ## Arm
