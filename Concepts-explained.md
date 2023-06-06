@@ -22,18 +22,18 @@ So when:
 
 # RC pulse input
 
-RC pulse input AKA rcpulse is received by a DSHOT frame:
+RC pulse input AKA `rcpulse` is received by a DSHOT frame:
 https://brushlesswhoop.com/dshot-and-bidirectional-dshot/
 
-rcpulse in DSHOT frame is a 11bit resolution value from 0 to 2047. Values from 0 to 47 inclusive are reserved for dshot commands, so effective values are the ones between 48 to 2047, that are recoded to 0 to 1999. When using bidirectional 3D mode recoded values from 0 to 999 are used for forward direction and values from 1000 to 1999 are used for reverse direction. When using normal mode values from 0 to 1999 are used for forward direction.
+`rcpulse` in the DSHOT frame is a 11bit value ranging from 0 to 2047. Values from 0 to 47 inclusive are reserved for DSHOT commands, so effective values are the ones between 48 to 2047, that are mapped to values from 0 to 1999. When using bidirectional 3D mode, mapped values from 0 to 999 are used for forward direction and values from 1000 to 1999 are used for reverse direction. When using normal mode values from 0 to 1999 are used for forward direction.
 
 11bit rcpulse is transformed depending on bidirectional 3D mode or normal mode is configured so when:
+* 10bit 24khz frequency and normal mode is used, the 0-1999 rcpulse is scaled to a 0-1023 PWM value (1024 steps)
+* 9bit 48khz frequency and normal mode is used, the 0-1999 rcpulse is scaled to a 0-511 PWM value (512 steps)
+* 8bit 96khz frequency and normal mode is used, the 0-1999 rcpulse is scaled to a 0-255 PWM value (256 steps)
 * 10bit 24khz frequency and bidirectional 3D mode is used, the 0-999 and 1000-1999 rcpulse are scaled to a 0-1023 PWM value
 * 9bit 48khz frequency and bidirectional 3D mode is used, the 0-999 and 1000-1999 rcpulse are scaled to a 0-511 PWM value
 * 8bit 96khz frequency and bidirectional 3D mode is used, the 0-999 and 1000-1999 rcpulse are scaled to a 0-255 PWM value
-* 10bit 24khz frequency and normal mode is used, the 0-1999 rcpulse is scaled to a 0-1023 PWM value
-* 9bit 48khz frequency and normal mode is used, the 0-1999 rcpulse is scaled to a 0-511 PWM value
-* 8bit 96khz frequency and normal mode is used, the 0-1999 rcpulse is scaled to a 0-255 PWM value
 
 # Deadtime
 
@@ -41,13 +41,15 @@ Bluejay hardware modulates motor windings voltage using a PWM waveform. When a p
 
 ![imagen](https://github.com/bird-sanctuary/bluejay/assets/2889851/3a6a03e9-cd7e-4b20-91fb-5fad78c1f055)
 
-Half bridge switching does not happen immediately so Q1 (half bridge arm) and Q2 (half bridge leg) cannot be driven with PWM and complementary PWM respectively at the same time, otherwise there would be a short moment in time where Q1 and Q2 are still switching so both may be open at the same time letting current through between VCC and GND (shoot through). For this reason BLDC ESCs insert a time between the commutation of Q1 and Q2 called deadtime and do the switching in an orderly manner.
+Half bridge switching does not happen immediately so Q1 (half bridge arm) and Q2 (half bridge leg) cannot be driven with PWM and complementary PWM respectively at the same time, otherwise there would be a short moment in time where Q1 and Q2 are still switching so both may be open at the same time letting current through between VCC and GND (shoot through). For this reason BLDC ESCs insert a time between the commutation of Q1 and Q2 called **deadtime** and do the switching in an orderly manner.
 
 > Inserting deadtime prevents shoot through (shorting VCC and GND).
 
-Every MOSFET model on the market has its own deadtime value. Manufacturers always use the same type of MOSFET with the same deadtime on their ESCs. For this reason each ESC model on the market has it's own deadtime for the ESC as whole.
+Every MOSFET model on the market has its own deadtime value that can be found in the datasheet (or calculated from the information in the datasheet). Manufacturers always use the same type of MOSFET with the same deadtime on their ESCs. For this reason each ESC model on the market has it's own deadtime for the ESC as whole.
 
-# PWM duty cycle and Deadtime
+> **Deadtime is NOT a tuning parameter**, there is a correct value for the deadtime which can be found (or calculcated) in the datasheet and needs to be verified by measuring the signal.
+
+# PWM duty cycle and deadtime
 
 Bluejay hardware uses center aligned PWM, so deadtime is inserted at the beginning and at the end of the PWM duty cycle.
 Normally CEX0 and CEX1 outputs have opposite polarity. This is the way Bluejay implements complementary PWM.
