@@ -1,13 +1,22 @@
 # PWM resolution
 
-Bluejay drives PWM by the EFM8BBxx PCA0 peripheral. PCA0 timebase is taken from 49Mhz system clock. PCA0 is capable of 8/9/10/11 and 16bit resolution PWM modes. Current Bluejay implementation makes use of 8, 9, and 10bit PWM modes. PWM frequency of each module is limited by the following formula:
+Bluejay drives PWM by the EFM8BBxx PCA0 peripheral. PCA0 timebase is taken from 49Mhz system clock. PCA0 is capable of 8, 9, 10, 11 and 16bit resolution PWM modes. Current Bluejay implementation makes use of **8, 9, and 10bit** PWM modes. PWM frequency of each module is limited by the following formula:
 
-PWMfreq = 49000000 / (2 * 2^bits)
+```
+PWMfreq = CLOCK / (2 * 2^bit)
+PWMfreq = 49MHz / (2 * 2^bit)
+```
 
 So when:
 * 10bit is used PWMfreq = 49000000/(2 * 1024) = 24khz
 * 9bit is used PWMfreq = 49000000/(2 * 512) = 48khz
 * 8bit is used PWMfreq = 49000000/(2 * 256) = 96khz
+
+|Bit| Steps | PWM Frequency|
+|---|---|----|
+| 10 | 1024 | 49MHz / (2 * 1024) = 24kHz |
+| 9 | 512 | 49MHz / (2 * 512) = 48kHz |
+| 8 | 256 | 49MHz / (2 * 256) = 96 kHz |
 
 > Notice: Factor 2 is used because of center aligned PWM is used in Bluejay for deadtime insertion. Check below.
 
