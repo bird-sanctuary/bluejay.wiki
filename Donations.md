@@ -10,6 +10,7 @@ Instead of asking for money - which can be a difficult thing to handle in a team
 This section is managed by the team members. Please contact them in discord in the [#donations](https://discord.com/channels/822952715944460368/1091878764843118604) channel. Developers have the *Developer* role, so they should be easy to spot.
 
 ### Daniel Mosquera
+* T-MOTOR F4 6A 1S AIO - On T-MOTOR testing kwad 
 * 2306 4s motors (no more 2306 4s motors needed)
 >* Ced_51 - TMotor F60 Pro III 2500kv (5x +) - Testing
 >* Ced_51 - Hypetrain Grinder 2306 2450kv (5x) - Testing
