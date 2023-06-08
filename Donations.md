@@ -36,7 +36,7 @@ This section is managed by the team members. Please contact them in discord in t
 * AIOs (no more AIOs needed at this moment)
 >* BetaFPV 1-2S F4 PRO 12A V2.2 ELRS - On Megablast testing kwad
 * ESCS (no more ESCs needed at this moment)
->* Skystars-RC - SKYSTARTS KO45 BLHeli_S (For new testing kwad)
+>* Skystars-RC - SKYSTARTS KO45 BLHeli_S (On testing kwad)
 >* Skystars-RC - SKYSTARTS KO45 BLHeli32 (For new AM32 testing kwad)
 
 ### saidinesh5
