@@ -27,7 +27,7 @@ This section is managed by the team members. Please contact them in discord in t
 >* 406FPV - PinkSanchez - Caddx Tarsier, SucceX micro stack, Xing Nano 1105 motors - Testing
 >* BetaFPV - Meteor85 - Meteor 85 - Testing
 >* BetaFPV - Meteor65 - Meteor 65 2022 (with Blackbox) - Testing
->* Miguel Juncal - fairy - F405, Sunnysky R30, Sunnysky 2305 - Testing - Motor 3 dead
+>* Miguel Juncal - fairy - F405, Sunnysky R30, Sunnysky 2305 - Testing
 * F722 FCs (no more F722 fcs needed at this moment)
 >* geordil - JHEMCU GF30F722-ICM F722 (1) - New testing kwad
 >* 406FPV - HGLRC Zeus F722 mini (1) - Workbench testing 
