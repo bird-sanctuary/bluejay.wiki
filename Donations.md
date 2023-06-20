@@ -6,7 +6,7 @@ Instead of asking for money - which can be a difficult thing to handle in a team
 3. We don't need to handle money
 4. The goods can be purchased in the region the developer lives in, skipping import duties and such
 
-## What we need
+## What do we need?
 This section is managed by the team members. Please contact them in discord in the [#donations](https://discord.com/channels/822952715944460368/1091878764843118604) channel. Developers have the *Developer* role, so they should be easy to spot.
 
 ### Daniel Mosquera
@@ -46,5 +46,5 @@ This section is managed by the team members. Please contact them in discord in t
 ### stylesuxx
 
 
-## What you get
+## What do you get?
 The warm feeling of having supported the developers of a project that brings you joy. Oh, also your name will show up in our list of supporters.
