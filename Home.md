@@ -15,8 +15,8 @@ The following bitrates are supported:
 | Bitrate | ESC Support          |
 |---------|----------------------|
 | 150     | `BB1 (L)`            |
-| 300     | `BB1 (L)`, `BB2 (H)` |
-| 600     | `BB2 (H)`            |
+| 300     | `BB1 (L)`, `BB2 (H, X)` |
+| 600     | `BB2 (H, X)`            |
 
 
 ## Development
