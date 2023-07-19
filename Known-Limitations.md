@@ -6,8 +6,8 @@ The following table shows a couple of experiments with different Motors/Firmware
 | Firmware/Motor          | Motor 1 twitching               | Motor 2 twitching               |
 |-------------------------|---------------------------------|---------------------------------|
 | **Bluejay 48khz bidir** |                                 |                                 |
-| 0802 19500kv            | 85000rpm - 1421 throttle - 1,1A | 83000rpm - 1491 throttle - 1,1A |
-| 1102 19000kv            | 83000rpm - 1474 throttle - 1,5A | 83000rpm - 1544 throttle - 1,2A |
+| 0802 - 19500kv          | 85000rpm - 1421 throttle - 1,1A | 83000rpm - 1491 throttle - 1,1A |
+| 1102 - 19000kv          | 83000rpm - 1474 throttle - 1,5A | 83000rpm - 1544 throttle - 1,2A |
 
 References:
 * [Initial issue](https://github.com/bird-sanctuary/bluejay/issues/21)
