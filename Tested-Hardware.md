@@ -29,6 +29,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | iFlight Nazgul5 v2 | v0.19.2 | 6s | 48khz + Bi-directional DSHOT300 - Betaflight 4.4 - No hot motors, flawless telemetry data - smoother flight. |
 | Darwin Babyape Pro| v0.16,v0.19.2 | 3S | 48kHz, Bi-directional Dshot600(BF 4.2)  Dshot300(BF 4.3) Dshot300(BF 4.4) |
 | GEPRC Cinebot30 | v0.19 | 4S | 48khz, DSHOT600, only had to reverse two motors after I flashed which are 1 and 4. Check your Cinebot's motors individually to be sure that they are spinning the right directions.|
+| GEPRC CineLog20 | v0.19 | 4S | 96khz, DSHOT300, only had to reverse two motors after I flashed which are 2 and 3. Check your Cinelog's motors individually to be sure that they are spinning the right directions.|
 
 ## AIOs
 
