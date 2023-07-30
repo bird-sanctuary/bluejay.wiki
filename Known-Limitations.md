@@ -37,11 +37,12 @@ Nonetheless super high kV motors are pushing the ESC to it's absolute limits. Se
 
 This also explains the twitching observed by @damosvil and is basically by design and not much we can change with the hardware used here.
 
-**Conclusion**: If you insist on running insanely high kV motors, be aware that you are running into real risk of reaching hardware limitations and thus de-syncs. If experiencing de-syncs there are a couple way to mitigate those in this situation:
+## Conclusion
+If you insist on running insanely high kV motors, be aware that you are running into real risk of reaching hardware limitations and thus de-syncs. If experiencing de-syncs there are a couple way to mitigate those in this situation:
 * throttle limit (this is a bit tricky since flight controller firmware might still send higher throttles values to the  ESC if needed)
 * motor output limit (preferred way since this will limit the actual throttle value sent to the ESCs. Reduce this value until de-syncs stop and you should be fine. You can also monitor this by looking at the RPM OSD element and see if you are coming into the critical RPM area)
 
-**Things to look into**:
+## Things to look into
 * Is there a way for us to simply limit commutation speed and try to not go faster once we are reaching our technical limit? Maybe have some safety offset to the max eRPM at which we try not to go faster?
 
 References:
