@@ -2,7 +2,7 @@
 
 Bluejay runs on ESCs based on the [EFM8 Busy Bee](https://www.silabs.com/mcu/8-bit/efm8-busy-bee), most notably as an upgrade to the [BLHeli_S](https://github.com/bitdump/BLHeli) firmware.
 
-See the [settings](Settings) page for information on how to configure Bluejay. If you are running into issues, check the [FAQ](faq) or visit us on [Discord](https://discord.gg/phAmtxnMMN).
+See the [settings](Settings) page for information about Bluejay settings. Check [setup](Setup) on how to configure specific Bluejay features. If you are running into issues, check the [FAQ](faq) or visit us on [Discord](https://discord.gg/phAmtxnMMN).
 
 ## Digital protocol (DShot)
 
