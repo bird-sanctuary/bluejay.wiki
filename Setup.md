@@ -6,7 +6,7 @@ Prior to Bluejay version 0.19 temperature protection has not been working at all
 
 **For the above reasons we have decided to disable temperature protection by default and make it an opt in feature instead.**
 
-## Setup
+## Setup (Betaflight)
 In order to make temperature protection work, the following steps are necessary (the description here is for Betaflight, but will be very similar for any other flight-controller firmware which implements EDT):
 
 1. Enable ESC Temperature OSD Element in Betaflight
