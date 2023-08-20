@@ -33,9 +33,13 @@ This will install the toolchain and uVision. To obtain a license key (which you 
 
     wine ~/.wine/drive_c/Keil_v5/UV4/UV4.exe
 
+Goto [https://www.silabs.com/developers/keil-pk51](https://www.silabs.com/developers/keil-pk51) to register for a free license.
+
+Retreive PSN from email.
+
 Go to `File` -> `License Management` note your `Computer ID`.
 
-With this information, you can request a license key on the [Keil license installation page](https://www.keil.com/license/install.htm?P=X9F3Y-I8FIW-TWSZ0). In the CID field, you need to enter the Computer ID which uVision showed you in the previous step.
+With this information, you can request a license key on the [Keil license installation page](https://www.keil.com/license/install.htm). In the CID field, you need to enter the Computer ID which uVision showed you in the previous step.
 
 The license ID will be sent to you via E-Mail, once received you paste it into the LIC field, press "Add LIC" and you are done.
 
