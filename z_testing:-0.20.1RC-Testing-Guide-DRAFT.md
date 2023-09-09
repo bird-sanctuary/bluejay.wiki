@@ -41,7 +41,7 @@ Please briefly read through [0.20 Testing Guide](https://github.com/bird-sanctua
 
 Once you have completed the following steps, please post your reports containing drone size and voltage alongside the above information on the Discord testing channel or on[PR#166](https://github.com/bird-sanctuary/bluejay/pull/166)
 
-## Testing minimum, maximum startup output limits (esc-configurator.com) and motor idle (fc firmware configurator)
+## Testing minimum, maximum startup output limits (esc-configurator.com) and motor idle (Betaflight Configurator Motors tab)
 >For all values: Increase with caution. Do not increase more than is needed. Remember the goal is to find lowest values to give the maximum risk reduction.
 - Open ESC-Configurator, and set both minimum and maximum startup power using the following user reports as a guide:
 
