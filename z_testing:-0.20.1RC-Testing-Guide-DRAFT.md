@@ -41,31 +41,36 @@ Please briefly read through [0.20 Testing Guide](https://github.com/bird-sanctua
 
 Once you have completed the following steps, please post your reports containing drone size and voltage alongside the above information on the Discord testing channel or on[PR#166](https://github.com/bird-sanctuary/bluejay/pull/166)
 
-## Testing minimum and maximum startup output limits
+## Testing minimum, maximum startup output limits (esc-configurator.com) and motor idle (fc firmware configurator)
 >For all values: Increase with caution. Do not increase more than is needed. Remember the goal is to find lowest values to give the maximum risk reduction.
 - Open ESC-Configurator, and set both minimum and maximum startup power using the following user reports as a guide:
 
-5" & 4S-6S - Min: 1010, Max: 1020, Idle 3%
+5" & 4S-6S - Min: 1010, Max: 1020, Idle 3% - Motors 2204 2400KV
 
-3" & 3S - Min: 1010, Max: 1030, Idle 3% - Motors 1303.3 5500KV, 3S
+3" & 3S - Min: 1010, Max: 1030, Idle 3% - Motors 1303.3 5500KV
 
 Propellers:
-* Do not spin on arm, increase both by 10: 
-Repeat until they consistently start.
+* They spin and stop repeatedly - Increase motor idle by 3%. Check that dynamic idle is disabled.
+* Do not spin or weakly spin and stop - Increase both min/max startup power by 10.
+Repeat until motors start or they start and stop continuously.
 * Consistently spin on the initial values: 
-Try reducing them 10 until they no longer start consistently and then repeat the above.
+Try reducing min/max startup power by 10 until they no longer start consistently and then repeat the above.
 * Start and then stall in flight: 
 Go to the below section.
 * Fail to start when battery is low:
-Increase maximum startup power by 10. 
+Increase motor idle or min/max startup maximum startup power by 10.
 
 The goal for this testing is find the lowest limits for the widest range of quads possible. This will help to reduce the risk for a wide range of users, and provide comparison to isolate increases that are unnecessary for the majority due to the result of failing motor bearing, larger motors etc
+
+
 ## Testing lowest idle
+
 ### Preferred: Static idle
 Finding this value is best described in many of the tuning guides online. Any testing to decrease this setting is at the users discretion, as the craft may not recover from 0% throttle.
-### Risky: Dynamic idle
->Due to the lack of closed loop operation, dynamic idle is very risky as it will continue to increase the motor speed in response to additional load. This means that the motors will continue to operate at or beyond full load for an extended period of time.
 
->Any testing of dynamic idle is done at your own risk. If you identify any issues with dynamic idle, an issue should be raised with the Betaflight team in the first instance. The BBL data mentioned above is critical in determining how much of a factor dynamic idle is playing. 
+### Risky: Dynamic idle
+>Due to the lack of closed loop operation, dynamic idle is very risky as it will continue to increase the motor speed in response to additional load when hitting objects or crashing. This means that the motors will continue to operate at or beyond full load for an extended period of time, possibly damaging the esc or the motors, during crash scenarios.
+
+> Any testing of dynamic idle is done at your own risk. If you identify any issues with dynamic idle, an issue should be raised with the Betaflight team in the first instance. The BBL data mentioned above is critical in determining how much of a factor dynamic idle is playing. 
 Find the lowest possible minimum RPM by working up in small increments is also recommended. Chris Rosser provides a good overview [here](https://www.youtube.com/watch?v=CAMcRbQh3xM): 
 
