@@ -8,11 +8,11 @@ There are at least three common themes in the reports received so far:
 * Dynamic idle
 * High PID tunes
 
-Turtle mode is the only thing directly impacted by this bugfix. 
+Turtle mode and bidirectional 3D mode are also impacted by this bugfix. 
 
 The response in a crash scenario depends on the users disarm speed, whether dynamic idle is enabled, throttle position, etc. If the motor is able to stall this bugfix will help limit damage after this. Startup limits have no effect when the motor is not stalled.  Please read [0.20 Testing Guide](https://github.com/bird-sanctuary/bluejay/wiki/z_archive:-0.20-Testing-Guide-and-Checklist) for information on temperature protection which does apply when the motor has not stalled. 
 
-In the other two instances; the motor may not stall and may receive power up to the motor_output_limit set in BF.
+In the other two instances; the motor may not stall and may receive power up to the motor_output_limit set in Betaflight or any other flight controller firmware.
 
 ## Testing background
 The ESC cannot tell whether it is outputting too much current when the motor is stalled because there is no phase current feedback in any BLHeli_S ESC. This is an 'open loop'. The worst case scenario of this are burnt motors/ESCs etc. 
