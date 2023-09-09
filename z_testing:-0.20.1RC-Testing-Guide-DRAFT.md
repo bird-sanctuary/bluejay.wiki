@@ -55,8 +55,7 @@ Propellers:
 Repeat until motors start or they start and stop continuously.
 * Consistently spin on the initial values: 
 Try reducing min/max startup power by 10 until they no longer start consistently and then repeat the above.
-* Start and then stall in flight: 
-Go to the below section.
+* Start and then stall in flight - It could potentially happen when motor idle is really low, so set motor idle to a convenient value.
 * Fail to start when battery is low:
 Increase motor idle or min/max startup maximum startup power by 10.
 
