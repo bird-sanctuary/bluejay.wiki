@@ -45,9 +45,9 @@ Once you have completed the following steps, please post your reports containing
 >For all values: Increase with caution. Do not increase more than is needed. Remember the goal is to find lowest values to give the maximum risk reduction.
 - Open ESC-Configurator, and set both minimum and maximum startup power using the following user reports as a guide:
 
-5" - Min: 1010, Max: 1020
+5" & 4S-6S - Min: 1010, Max: 1020, Idle 3%
 
-3" - Min: 1010, Max: 1030 - Motors 1303.3 5500KV, 3S
+3" & 3S - Min: 1010, Max: 1030, Idle 3% - Motors 1303.3 5500KV, 3S
 
 Propellers:
 * Do not spin on arm, increase both by 10: 
