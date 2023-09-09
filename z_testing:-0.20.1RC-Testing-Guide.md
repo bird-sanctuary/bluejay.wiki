@@ -14,9 +14,11 @@ In the other two instances; the motor may not stall and may receive power up to 
 ## Testing background
 The ESC cannot tell whether it is outputting too much current when the motor is stalled because there is no phase current feedback in any BLHeli_S ESC. The worst case scenario of this are burnt motors/ESCs etc.
 
-To reduce this risk, the firmware implements a lower throttle value (output PWM duty cycle) on initial startup before setting the output cycle based on the input throttle value. The current this initial startup value corresponds to varies depending on the equipment.
-
 Setting the lowest possible startup limits is the only thing that reduces the risk of this occuring.
+
+The startup limits represent a lower throttle value (output PWM duty cycle) the controller uses on initial startup before setting the output cycle based on the input throttle value. The current this initial startup value corresponds to varies depending on the equipment.
+
+
 
 Once the motors start, they are kept spinning by the motor idle value set in BetaFlight, and there are no limits in place on the ESC unless you have enabled temperature protection. 
 
