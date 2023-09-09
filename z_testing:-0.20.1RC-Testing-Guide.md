@@ -12,7 +12,9 @@ Turtle mode is the only thing directly impacted by this bugfix.
 In the other two instances; the motor may not stall and may receive power up to the motor_output_limit set in BF. Any problems caused by the last two may not have been noticeable until the improved RPM telemetry rate implemented in the last release.
 
 ## Testing background
-The ESC cannot tell whether it is outputting too much current when the motor is stalled because there is no phase current feedback in any BLHeli_S ESC. The consequences of this are burnt motors/ESCs etc.
+The ESC cannot tell whether it is outputting too much current when the motor is stalled because there is no phase current feedback in any BLHeli_S ESC. The worst case scenario of this are burnt motors/ESCs etc.
+
+To reduce this risk, the firmware implements a lower throttle value (output PWM duty cycle) on initial startup before setting the output cycle based on the input throttle value. The current this initial startup value corresponds to varies depending on the equipment.
 
 Setting the lowest possible startup limits is the only thing that reduces the risk of this occuring.
 
@@ -20,14 +22,14 @@ Once the motors start, they are kept spinning by the motor idle value set in Bet
 
 Therefore there are three settings that need to be set correctly in order to ensure maximum reduction of risk.
 
-Please briefly read through [0.20 Testing Guide](z_archive:-0.20-Testing-Guide-and-Checklist) to understand the goals of 0.20.
+Please briefly read through [0.20 Testing Guide](https://github.com/bird-sanctuary/bluejay/wiki/z_archive:-0.20-Testing-Guide-and-Checklist) to understand the goals of 0.20.
 
 ## What are we going to test?
 - [ ] Minimum startup limit
 - [ ] Maximum startup limit
 - [ ] Minimum idle setting
 - [ ] Log Motor RPM, Motor Outputs %, FC current.
-- [ ] OPTIONAL: Advanced logging see [0.20 Testing Guide](z_archive:-0.20-Testing-Guide-and-Checklist)
+- [ ] OPTIONAL: Advanced logging see [0.20 Testing Guide](https://github.com/bird-sanctuary/bluejay/wiki/z_archive:-0.20-Testing-Guide-and-Checklist)
 
 ## What do we need?
  A drone with Blheli_S/Bluejay based ESCs and optionally with blackbox
