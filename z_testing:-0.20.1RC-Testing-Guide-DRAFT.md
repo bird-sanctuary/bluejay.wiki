@@ -67,8 +67,11 @@ The goal for this testing is find the lowest limits for the widest range of quad
 ### Preferred: Static idle
 Finding this value is best described in many of the tuning guides online. Any testing to decrease this setting is at the users discretion, as the craft may not recover from 0% throttle.
 
-### Risky: Dynamic idle
->Due to the lack of closed loop operation, dynamic idle is very risky as it will continue to increase the motor speed in response to additional load when hitting objects or crashing. This means that the motors will continue to operate at or beyond full load for an extended period of time, possibly damaging the esc or the motors, during crash scenarios.
+### Risky/avoid on 1S and 2S: Dynamic idle
+
+>In current dynamic idle implementation, motor idle doesn't apply. On low voltage 1S kwads with high deadtime escs it makes harder to start the motors, so the only choice for pilots is to crank up min/max startup power **unadvertedly disabling motor protection**. In that case the risk of damaging the ESC is very high.
+
+>Due to the lack of closed loop operation, dynamic idle is very risky as it will continue to increase the motor speed in response to additional load when hitting objects or crashing. This means that the motors will continue to operate at or beyond full load for an extended period of time, possibly damaging the esc or the motors, during these crash scenarios.
 
 > Any testing of dynamic idle is done at your own risk. If you identify any issues with dynamic idle, an issue should be raised with the Betaflight team in the first instance. The BBL data mentioned above is critical in determining how much of a factor dynamic idle is playing. 
 Find the lowest possible minimum RPM by working up in small increments is also recommended. Chris Rosser provides a good overview [here](https://www.youtube.com/watch?v=CAMcRbQh3xM): 
