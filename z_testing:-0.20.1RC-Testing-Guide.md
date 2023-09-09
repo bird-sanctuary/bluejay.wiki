@@ -1,6 +1,6 @@
 # v0.20.1 Testing
-0.20.1 targets startup power issues found in 0.20 as first reported here: https://github.com/bird-sanctuary/bluejay/issues/146
-The overall startup logic has been improved - see https://github.com/bird-sanctuary/bluejay/pull/166
+0.20.1 targets startup power issues found in 0.20 as first reported [here](https://github.com/bird-sanctuary/bluejay/issues/146). 
+The overall startup logic has been improved, see [PR#166](https://github.com/bird-sanctuary/bluejay/pull/166)
 
 There are at least three common themes in the reports received so far:
 * Turtle mode
@@ -20,17 +20,23 @@ Once the motors start, they are kept spinning by the motor idle value set in Bet
 
 Therefore there are three settings that need to be set correctly in order to ensure maximum reduction of risk.
 
-Please briefly read through 0.20 Testing Guide to understand the goals of 0.20.
+Please briefly read through [0.20 Testing Guide](z_archive:-0.20-Testing-Guide-and-Checklist) to understand the goals of 0.20.
 
 ## What are we going to test?
 - [ ] Minimum startup limit
 - [ ] Maximum startup limit
 - [ ] Minimum idle setting
 - [ ] Log Motor RPM, Motor Outputs %, FC current.
-- [ ] OPTIONAL: Advanced logging see previous 0.20 guide
+- [ ] OPTIONAL: Advanced logging see [0.20 Testing Guide](z_archive:-0.20-Testing-Guide-and-Checklist)
 
-Once you have completed the following steps, please post your reports containing drone size and voltage alongside the above information on the Discord testing channel or on the PR
-https://github.com/bird-sanctuary/bluejay/pull/166
+## What do we need?
+ A drone with Blheli_S/Bluejay based ESCs and optionally with blackbox
+> ** If you have a drone with aggressive PIDs, please consider retuning or reverting to BF defaults when on v0.20.1 **
+- [ ] Bluejay 0.20.1 rc**1** firmware files: from [PR#166](https://github.com/bird-sanctuary/bluejay/pull/166#issuecomment-1711879627)
+- [ ] Betaflight at 4.4.0 - on later versions there are currently some DSHOT bugs being worked out which makes it not suitable for testing yet
+> **If you flashed previous rc versions of 0.20, please restore the default settings via esc-configurator.**
+
+Once you have completed the following steps, please post your reports containing drone size and voltage alongside the above information on the Discord testing channel or on[PR#166](https://github.com/bird-sanctuary/bluejay/pull/166)
 
 ## Testing minimum and maximum startup output limits
 >For all values: Increase with caution. Do not increase more than is needed. Remember the goal is to find lowest values to give the maximum risk reduction.
@@ -58,11 +64,5 @@ Finding this value is best described in many of the tuning guides online. Any te
 >Due to the lack of closed loop operation, dynamic idle is very risky as it will continue to increase the motor speed in response to additional load. This means that the motors will continue to operate at or beyond full load for an extended period of time.
 
 >Any testing of dynamic idle is done at your own risk. If you identify any issues with dynamic idle, an issue should be raised with the Betaflight team in the first instance. The BBL data mentioned above is critical in determining how much of a factor dynamic idle is playing. 
-Find the lowest possible minimum RPM by working up in small increments is also recommended. Chris Rosser provides a good overview here:
+Find the lowest possible minimum RPM by working up in small increments is also recommended. Chris Rosser provides a good overview [here](https://www.youtube.com/watch?v=CAMcRbQh3xM): 
 
-## What do we need?
- A drone with Blheli_S/Bluejay based ESCs and optionally with blackbox
-> ** If you have a drone with aggressive PIDs, please consider retuning or reverting to BF defaults when on v0.20.1 **
-- [ ] Bluejay 0.20.1 rc**1** firmware files:
-- [ ] Betaflight at 4.4.0 - on later versions there are currently some DSHOT bugs being worked out which makes it not suitable for testing yet
-> **If you flashed previous rc versions of 0.20, please restore the default settings via esc-configurator.**
