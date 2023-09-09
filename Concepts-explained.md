@@ -58,7 +58,7 @@ Normally CEX0 and CEX1 outputs have opposite polarity. This is the way Bluejay i
 
 ![imagen](https://github.com/bird-sanctuary/bluejay/assets/2889851/0f9b1fee-10c2-48f0-a22f-3eadc2708272)
 
-# PWM resolution and Deadtime
+# PWM resolution
 
 Bluejay uses the system clock of 49Mhz as PCA (Programmable Counter Array, used to generate PWM signal) clock source. This peripheral has several bit resolution options to generate PWM waveforms. When choosing 8bit resolution the PCA is capable of producing a 96Khz waveform, when choosing 9bit, the PCA produces a 48khz waveform and when using 10bit it produces a 24khz waveform.
 
