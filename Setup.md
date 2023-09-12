@@ -35,7 +35,7 @@ Worn motors and batteries may affect to the necessary settings in your kwad.
 | 48khz 1S 19500kv deadtime 5   | 1080/1120             | 9          |
 | 48khz 1S 27500kv deadtime 5   | 1040/1060             | 8          |
 | 48khz 1S 32500kv deadtime 10  | 1050/1070             | 8          |
-| 48khz 1S 19500kv deadtime 30  | 1125/1200             | 17          |
+| 48khz 1S 19500kv deadtime 30  | 1125/1200             | 16         |
 
 
 # Extended DSHOT Telemetry - EDT
