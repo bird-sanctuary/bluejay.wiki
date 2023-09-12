@@ -26,7 +26,9 @@ Motor Idle also known as Digital Idle is a setting implemented in the flight con
 
 In this section we are going to give values to guarantee the maximum protection of your motors and ESCs. If you use much bigger values you understand that you are assuming the risk of burning your motors and ESCs. Also assume that this values will increase the protection of the motors, but external events like crashings and jamming always affect to the durability of your hardware.
 
+
 | Motor Voltage | min/max startup power | Motor Idle |
+|---------------|-----------------------|------------|
 | 4S and above  | 1010/1020             | 5,5        |
 | 3S            | 1020/1040             | 5,5        |
 
