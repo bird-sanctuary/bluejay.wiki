@@ -24,7 +24,7 @@ Motor Idle also known as Digital Idle is a setting implemented in the flight con
 
 ## Recommended values
 
-In this section we are going to give values to guarantee the maximum protection of your motors and ESCs. If you use much bigger values you understand that you are assuming the risk of burning your motors and ESCs. Also assume that this values will increase the protection of the motors, but external events like crashings and jamming always affect to the durability of your hardware.
+In this section we are going to give values that forked for us to guarantee the maximum protection of your motors and ESCs. If you use much bigger values you understand that you are assuming the risk of burning your motors and ESCs. Also assume that this values will increase the protection of the motors, but external events like crashings and jamming always affect to the durability of your hardware.
 
 Worn motors and batteries may affect to the necessary settings in your kwad.
 
