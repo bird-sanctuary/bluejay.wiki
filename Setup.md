@@ -3,7 +3,7 @@ This page aims to help you set up specific Bluejay features.
 
 # Startup Power, Motor Idle and recommended settings
 
-Bluejay has two settings for startup power, min and max. It is important to set those correctly to protect your motors and ESCs during the jammings produced during crashes and turtling. Startup power is used when initially spinning up the motors. Min startup power is - as the name suggests - the minimum throttle that is applied when starting up the motor. Should it not spin from the get go, throttle is increased incrementally up to max startup power. Should the motors not spin up when max startup power is applied, the motors are assumed to be stalled.
+Bluejay has two settings for startup power, min and max. It is important to set those correctly to protect your motors and ESCs during the jammings produced in crashes and turtling. Startup power is used when initially spinning up the motors. Min startup power is - as the name suggests - the minimum throttle that is applied when starting up the motor. Should it not spin from the get go, throttle is increased incrementally up to max startup power. Should the motors not spin up when max startup power is applied, the motors are assumed to be stalled.
 
 
 ## Setting Min Startup Power
