@@ -26,11 +26,17 @@ Motor Idle also known as Digital Idle is a setting implemented in the flight con
 
 In this section we are going to give values to guarantee the maximum protection of your motors and ESCs. If you use much bigger values you understand that you are assuming the risk of burning your motors and ESCs. Also assume that this values will increase the protection of the motors, but external events like crashings and jamming always affect to the durability of your hardware.
 
+Worn motors and batteries may affect to the necessary settings in your kwad.
 
-| Motor Voltage | min/max startup power | Motor Idle |
-|---------------|-----------------------|------------|
-| 4S and above  | 1010/1020             | 5,5        |
-| 3S            | 1020/1040             | 5,5        |
+| Motor Voltage           | min/max startup power | Motor Idle |
+|-------------------------|-----------------------|------------|
+| 4S and above            | 1010/1020             | 5,5        |
+| 3S                      | 1020/1040             | 5,5        |
+| 2S                      | 1040/1060             | 8          |
+| 1S 19500kv deadtime 5   | 1080/1120             | 9          |
+| 1S 27500kv deadtime 5   | 1040/1060             | 8          |
+| 1S 32500kv deadtime 10  | 1050/1070             | 8          |
+
 
 # Extended DSHOT Telemetry - EDT
 Bluejay implements [EDT - external DSHOT telemetry](https://github.com/bird-sanctuary/extended-dshot-telemetry) on open extension of the DSHOT bi-directional telemetry functionality. This allows the ESC to send additional telemetry back to the flight controller and also allows for more advanced safety features like for example to wait for en EDT-Handshake before allowing the motors to be armed.
