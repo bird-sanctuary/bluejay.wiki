@@ -1,19 +1,34 @@
 This page aims to help you set up specific Bluejay features.
 
-# Startup Power
+
+# Startup Power, Motor Idle and recommended settings
+
 Bluejay has two settings for startup power, min and max. It is important to set those correctly. Startup power is used when initially spinning up the motors. Min startup power is - as the name suggests - the minimum throttle that is applied when starting up the motor. Should it not spin from the get go, throttle is increased incrementally up to max startup power. Should the motors not spin up when max startup power is applied, the motors are assumed to be stalled.
 
+
 ## Setting Min Startup Power
+
 Start at the default, arm the copter see if the motors are all spinning up. If not, increase min startup power to a point where all motors will spin up consistently when you arm.
 
-Should the defaults already spin up all motors consistently, you can try decreasing startup power.
+Should the defaults already spin up all motors consistently, you can increase motor/esc protection decreasing startup power.
 
-> On whoops - especially 1S whoops - it might be necessary to max out this setting. In certain circumstances it might even be necessary to increase min throttle in the Flight controller firmware.
 
 ## Setting Max Startup Power
-Max startup power is where it gets tricky - you want this to be as low as possible and as high as needed. This setting will prevent your motors and ESCs from going up in smoke in stall situations. Setting it too low might have a negative effect on turtle mode, where the motors might naturally have a harder time to spin up because the quad is resting upside down on the motors.
 
-> A good rule of thumb is to have Max Startup Power set to 200(?) more than min startup power and work from there.
+Max startup power is where it gets tricky - you want this to be as low as possible and as high as needed. This setting will prevent your motors and ESCs from going up in smoke in stall situations. Setting it too low might have a negative effect on turtle mode, in the case something is stopping the prop, where the motors might naturally have a harder time to spin up because the quad is resting upside down on the motors.
+
+
+## Motor Idle
+
+Motor Idle also known as Digital Idle is a setting implemented in the flight controller firmware. This setting is very important, because as soon as the ESC realizes that motor is spinning it delegates the throttle authority to the flight controller, so if this setting is low the motor will stall and stop after being spooled up.
+
+## Recommended values
+
+In this section we are going to give values to guarantee the maximum protection of your motors and ESCs. If you use much bigger values you understand that you are assuming the risk of burning your motors and ESCs. Also assume that this values will increase the protection of the motors, but external events like crashings and jamming always affect to the durability of your hardware.
+
+| Motor Voltage | min/max startup power | Motor Idle |
+| 4S and above  | 1010/1020             | 5,5        |
+| 3S            | 1020/1040             | 5,5        |
 
 # Extended DSHOT Telemetry - EDT
 Bluejay implements [EDT - external DSHOT telemetry](https://github.com/bird-sanctuary/extended-dshot-telemetry) on open extension of the DSHOT bi-directional telemetry functionality. This allows the ESC to send additional telemetry back to the flight controller and also allows for more advanced safety features like for example to wait for en EDT-Handshake before allowing the motors to be armed.
