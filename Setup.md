@@ -33,7 +33,7 @@ Worn motors and batteries may affect to the necessary settings in your kwad.
 | 4S and above                  | 1010/1020             | 5,5        |
 | 3S                            | 1020/1040             | 5,5        |
 | 48khz 1S 19500kv deadtime 5   | 1080/1120             | 9          |
-| 48khz 1S 27500kv deadtime 5   | 1040/1060             | 8          |
+| 48khz 1S 28500kv deadtime 5   | 1040/1060             | 8          |
 | 48khz 1S 32500kv deadtime 10  | 1050/1070             | 8          |
 | 48khz 1S 19500kv deadtime 30  | 1125/1200             | 16         |
 
