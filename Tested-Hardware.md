@@ -18,7 +18,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | Flywoo Firefly 2S Nano Baby 20 | v0.19.2 | 2S | 96 PWM Frequency, min start power had to be increased to get motors spinning, Demag compensation had to be set to high or motors would stop above half throttle |
 | HappyModel Crux35 Analog | v0.16 | 3-4s | 48khz, Had to flash from bheli s due to rough running and hot motors. Running BlueJay defaults and works great |
 | HappyModel Mobula6 | v0.14 | 1s | |
-| HappyModel Mobula6 ELRS| v0.14 | 1s | |
+| HappyModel Mobula6 ELRS| v0.19 | 1s | |
 | HappyModel Mobeetle6 ELRS| v0.20 (RC10) | 1s | 48 PWM, Diamond F4 - Betaflight 4.4.0 |
 | HappyModel Mobula7 ELRS| v0.16 | 1s | (Beginner) 96 PWM Frequency; Set Min/Max start power to maximum amounts for all motors to spin |
 | NewBeeDrone AcroBee BLV3 | v0.14 - v0.16 | 1s | 48khz + DSHOT600. |
