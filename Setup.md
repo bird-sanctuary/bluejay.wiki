@@ -4,7 +4,7 @@ This page aims to help you set up specific Bluejay features.
 # Startup Power and Motor Idle Setup
 > **Perform a hardware inspection before proceeding (check solder joints, wires, motor bolts. bearings etc)**
 
-It is important to set these correctly to protect your motors and ESCs during the jammings produced in crashes and turtling. 
+It is important to set the min/max startup limits in ESC-Configurator and the motor idle setting in your flight controller correctly to protect your motors and ESCs during the jammings produced in crashes and turtling. 
 
 These are the settings that need to be set correctly in order to ensure maximum reduction of risk:
 ## Min/Max Startup Limits
