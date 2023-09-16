@@ -2,6 +2,8 @@ This page aims to help you set up specific Bluejay features.
 
 
 # Startup Power and Motor Idle Setup
+> **Perform a hardware inspection before proceeding (check solder joints, wires, motor bolts. bearings etc)**
+
 It is important to set these correctly to protect your motors and ESCs during the jammings produced in crashes and turtling. 
 
 These are the settings that need to be set correctly in order to ensure maximum reduction of risk:
@@ -67,15 +69,17 @@ Try reducing min/max startup power by 10 until they no longer start consistently
 * Fail to start when battery is low:
 Increase motor idle or max startup maximum startup power by 10.
 
-## Startup limits different from the above
+### Major difference from startup limits listed
 As each setup is different, some variation may be observed. However too much variation can indicate a problem. 
 
 For any difference +/- 10 from a similar quad in the table above:
-> **Perform a hardware inspection before proceeding (check solder joints, wires, motor bolts. bearings etc)**
+> **Perform a detailed hardware inspection before proceeding (check solder joints, wires, motor bolts. bearings etc)**
 
 Testing with crashed quads has shown they normally do not require an increase in the startup limits.
 
-Please report to the team on Discord or as a Github issue. Please include a screenshot of your ESC settings from ESC-Configurator, and a diff all from your flight controller. This may help catch an issue early before it does damage to your ESC or another users.
+If it is a close match to an entry above, please report any increases or decreases to the team on Discord or as a Github issue. Please include a screenshot of your ESC settings from ESC-Configurator, and a `diff all` from your flight controller. This may help catch an issue early before it does damage to your ESC or another users.
+
+If there is no close match, proceed with caution. For a quad with a deadtime <25, any adjustment outside of +/- 10 from the most similar entry is likely too much and will reduce your startup protection. Make sure you have followed the steps around motor idle, and consider reporting as above.
 
 # Extended DSHOT Telemetry - EDT
 Bluejay implements [EDT - external DSHOT telemetry](https://github.com/bird-sanctuary/extended-dshot-telemetry) on open extension of the DSHOT bi-directional telemetry functionality. This allows the ESC to send additional telemetry back to the flight controller and also allows for more advanced safety features like for example to wait for en EDT-Handshake before allowing the motors to be armed.
