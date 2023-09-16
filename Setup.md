@@ -27,8 +27,12 @@ Motor Idle also known as Digital Idle is a setting implemented in the flight con
 In this section we are going to give values that have worked for the testing team to give you the maximum protection of your motors and ESCs. 
 > **If you use much bigger values you increase the risk of burning your motors and ESCs.** Also assume that this values will increase the protection of the motors, but external events like crashings and jamming always affect to the durability of your hardware.
 
-Worn motors and batteries may affect to the necessary settings in your kwad. 
+> Worn motors and batteries may affect to the necessary settings in your kwad. 
 
+Please find the deadtime of your ESC - one way to do this is looking at the layout inside ESC-Configurator, with a format x_y_nn, where nn is the deadtime.
+A layout of O_H_5 has a deadtime of 5 for example. 
+
+### Deadtime <20
 | Motor Voltage                 | min/max startup power | Motor Idle |
 |-------------------------------|-----------------------|------------|
 | 4S and above                  | 1010/1020             | 5,5        |
@@ -36,9 +40,15 @@ Worn motors and batteries may affect to the necessary settings in your kwad.
 | 48khz 1S 19500kv deadtime 5   | 1080/1120             | 9          |
 | 48khz 1S 28500kv deadtime 5   | 1040/1060             | 8          |
 | 48khz 1S 32500kv deadtime 10  | 1050/1070             | 8          |
+
+### Deadtime >20
+>Deadtimes greater than 20 are a special case, and can require a drastic increase in startup limits. Proceed with caution! You should not need values this high unless you have a high deadtime ESC! **Using these settings on a low deadtime ESC will probably result in failure**
+
+| Motor Voltage                 | min/max startup power | Motor Idle |
+|-------------------------------|-----------------------|------------|
 | 48khz 1S 19500kv deadtime 30  | 1125/1200             | 16         |
 
-If you want the maximum possible protection, you still need to find the lowest possible values for your quad.
+If you want the maximum possible protection, you still need to find the lowest possible values for your particular type of quad:
 
 ## Setting Min/Max Startup Limits and Motor Idle Settings
 > For all values: Remember the goal is to **find lowest values to give the maximum risk reduction**.
@@ -54,6 +64,15 @@ Try reducing min/max startup power by 10 until they no longer start consistently
 * Start and then stall in flight - It could potentially happen when motor idle is really low, so set motor idle to a convenient value.
 * Fail to start when battery is low:
 Increase motor idle or max startup maximum startup power by 10.
+
+## Startup limits different from the above
+As each setup is different, some variation may be observed. However too much variation can indicate a problem. 
+
+For any difference +/- 10 from a similar quad in the table above:
+### Quad been crashed previously
+You may need higher startup limits than normal, and your protection will be reduced as a result
+### Quad new/ no damage
+Please report to the team on Discord or as a Github issue. Please include a screenshot of your ESC settings from ESC-Configurator, and a diff all from your flight controller. This may help catch an issue early before it does damage to your ESC or another users.
 
 # Extended DSHOT Telemetry - EDT
 Bluejay implements [EDT - external DSHOT telemetry](https://github.com/bird-sanctuary/extended-dshot-telemetry) on open extension of the DSHOT bi-directional telemetry functionality. This allows the ESC to send additional telemetry back to the flight controller and also allows for more advanced safety features like for example to wait for en EDT-Handshake before allowing the motors to be armed.
