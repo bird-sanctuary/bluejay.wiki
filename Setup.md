@@ -72,7 +72,7 @@ Increase motor idle or max startup maximum startup power by 10.
 ### Major difference from startup limits listed
 As each setup is different, some variation may be observed. However too much variation can indicate a problem. 
 
-For any difference +/- 10 from a similar quad in the table above:
+For any difference greater than +/- 10 from a similar quad in the table above:
 > **Perform a detailed hardware inspection before proceeding (check solder joints, wires, motor bolts. bearings etc)**
 
 Testing with crashed quads has shown they normally do not require an increase in the startup limits.
