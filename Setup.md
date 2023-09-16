@@ -71,9 +71,10 @@ Increase motor idle or max startup maximum startup power by 10.
 As each setup is different, some variation may be observed. However too much variation can indicate a problem. 
 
 For any difference +/- 10 from a similar quad in the table above:
-### Quad been crashed previously
-Your hardware is possibly failing, as testing with crashed quads has shown they normally do not require an increase in the startup limits. Please check solder joints, wires, motor bolts etc
-### Quad new/ no damage
+> **Perform a hardware inspection before proceeding (check solder joints, wires, motor bolts. bearings etc)**
+
+Testing with crashed quads has shown they normally do not require an increase in the startup limits.
+
 Please report to the team on Discord or as a Github issue. Please include a screenshot of your ESC settings from ESC-Configurator, and a diff all from your flight controller. This may help catch an issue early before it does damage to your ESC or another users.
 
 # Extended DSHOT Telemetry - EDT
