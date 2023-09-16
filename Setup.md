@@ -32,7 +32,7 @@ In this section we are going to give values that have worked for the testing tea
 Please find the deadtime of your ESC - one way to do this is looking at the layout inside ESC-Configurator, with a format x_y_nn, where nn is the deadtime.
 A layout of O_H_5 has a deadtime of 5 for example. 
 
-### Deadtime <20
+### Deadtime <25
 | Motor Voltage                 | min/max startup power | Motor Idle |
 |-------------------------------|-----------------------|------------|
 | 4S and above                  | 1010/1020             | 5,5        |
@@ -41,7 +41,7 @@ A layout of O_H_5 has a deadtime of 5 for example.
 | 48khz 1S 28500kv deadtime 5   | 1040/1060             | 8          |
 | 48khz 1S 32500kv deadtime 10  | 1050/1070             | 8          |
 
-### Deadtime >20
+### Deadtime >25
 >Deadtimes greater than 20 are a special case, and can require a drastic increase in startup limits. Proceed with caution! You should not need values this high unless you have a high deadtime ESC! **Using these settings on a low deadtime ESC will probably result in failure**
 
 | Motor Voltage                 | min/max startup power | Motor Idle |
