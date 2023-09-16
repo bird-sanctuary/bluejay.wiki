@@ -6,7 +6,6 @@ This page aims to help you set up specific Bluejay features.
 
 It is important to set the min/max startup limits in ESC-Configurator and the motor idle setting in your flight controller correctly to protect your motors and ESCs during the jammings produced in crashes and turtling. 
 
-These are the settings that need to be set correctly in order to ensure maximum reduction of risk:
 ## Min/Max Startup Limits
 >The ESC cannot tell whether it is outputting too much current when the motor is stalled because there is no phase current feedback in any BLHeli_S based ESC. This is 'open loop' control. 
 
