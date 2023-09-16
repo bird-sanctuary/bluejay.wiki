@@ -25,9 +25,11 @@ Motor Idle also known as Digital Idle is a setting implemented in the flight con
 ## Recommended settings
 
 In this section we are going to give values that have worked for the testing team to give you the maximum protection of your motors and ESCs. 
-> **If you use much bigger values you increase the risk of burning your motors and ESCs.** Also assume that this values will increase the protection of the motors, but external events like crashings and jamming always affect to the durability of your hardware.
+> **If you use larger values you increase the risk of burning your motors and ESCs.** 
 
-> Worn motors and batteries may affect to the necessary settings in your kwad. 
+> These values will help increase the protection of the motors, but external events like crashings and jamming always affect to the durability of your hardware.
+
+> Worn batteries may affect to the necessary settings in your kwad. 
 
 Please find the deadtime of your ESC - one way to do this is looking at the layout inside ESC-Configurator, with a format x_y_nn, where nn is the deadtime.
 A layout of O_H_5 has a deadtime of 5 for example. 
@@ -42,7 +44,7 @@ A layout of O_H_5 has a deadtime of 5 for example.
 | 48khz 1S 32500kv deadtime 10  | 1050/1070             | 8          |
 
 ### Deadtime >25
->Deadtimes greater than 20 are a special case, and can require a drastic increase in startup limits. Proceed with caution! You should not need values this high unless you have a high deadtime ESC! **Using these settings on a low deadtime ESC will probably result in failure**
+>Deadtimes greater than 20 are a special case, and can require a drastic increase in startup limits. **Proceed with caution! You should not need values this high unless you have a high deadtime ESC! Using these settings on a low deadtime ESC will probably result in failure**
 
 | Motor Voltage                 | min/max startup power | Motor Idle |
 |-------------------------------|-----------------------|------------|
@@ -70,7 +72,7 @@ As each setup is different, some variation may be observed. However too much var
 
 For any difference +/- 10 from a similar quad in the table above:
 ### Quad been crashed previously
-You may need higher startup limits than normal, and your protection will be reduced as a result
+Your hardware is possibly failing, as testing with crashed quads has shown they normally do not require an increase in the startup limits. Please check solder joints, wires, motor bolts etc
 ### Quad new/ no damage
 Please report to the team on Discord or as a Github issue. Please include a screenshot of your ESC settings from ESC-Configurator, and a diff all from your flight controller. This may help catch an issue early before it does damage to your ESC or another users.
 
