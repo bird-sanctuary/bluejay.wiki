@@ -12,7 +12,7 @@ These are the settings that need to be set correctly in order to ensure maximum 
 
 >Setting the **lowest possible startup limits** is the only thing that reduces the risk of this occurring.
 
-The startup limits represent a fixed lower throttle value Bluejay uses on initial startup before setting the output cycle based on the input throttle value. The current given by the initial startup value varies depending on the equipment. 
+The startup limits represent a fixed lower throttle value Bluejay outputs on initial startup before using the value given by the FC. The current given by the initial startup value varies depending on the equipment. 
 
 First Bluejay tries to start motors at min startup setting. If this fails it incrementally increases the startup power up each startup attempt to the max startup setting. 
 
@@ -116,9 +116,8 @@ In order to make temperature protection work, the following steps are necessary 
 4. Check temperature reading - if they are in a sane range, you can enable temperature protection. A sane range would be ambient temperature +10-20 degrees. Keep in mind that it is likely that not all ESCs will read the same exact value, but they should be in the same ballpark. If the temp readings are 0 or on the upper limit of 255, then something is not correct, you can try changing the power rating and checking the measurements again.
 
 # Dynamic Idle
->Risky/avoid on 1S and 2S: Dynamic idle
-
->In current dynamic idle implementation, motor idle doesn't apply. On low voltage 1S kwads with high deadtime escs it makes harder to start the motors, so the only choice for pilots is to crank up min/max startup power **unadvertedly disabling motor protection**. In that case the risk of damaging the ESC is very high.
+>**Risky/avoid on 1S and 2S**
+In current dynamic idle implementation, motor idle doesn't apply. On low voltage 1S kwads with high deadtime escs it makes harder to start the motors, so the only choice for pilots is to crank up min/max startup power **unadvertedly disabling motor protection**. In that case the risk of damaging the ESC is very high.
 
 > Due to the lack of closed loop operation, dynamic idle is very risky as it will continue to increase the motor speed in response to additional load when hitting objects or crashing. This means that the motors will continue to operate at or beyond full load for an extended period of time, possibly damaging the esc or the motors, during these crash scenarios.
 
