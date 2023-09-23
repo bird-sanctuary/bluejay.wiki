@@ -48,11 +48,11 @@ A layout of O_H_5 has a deadtime of 5 for example.
 ### Deadtime >25
 >Deadtimes greater than 20 are a special case, and can require a drastic increase in startup limits when kwad is powered at 1S and 2S. **Proceed with caution! You should not need values this high unless you have a high deadtime ESC! Using these settings on a low deadtime ESC will probably result in failure**
 
-| Motor Voltage                 | min/max startup power | Motor Idle |
-|-------------------------------|-----------------------|------------|
-| 4S and above                  | 1010/1020             | 5,5        |
-| 3S                            | 1020/1040             | 5,5        |
-| 48khz 1S 19500kv deadtime 30  | 1125/1200             | 16         |
+| Motor Voltage                      | min/max startup power | Motor Idle |
+|------------------------------------|-----------------------|------------|
+| 4S and above                       | 1010/1020             | 5,5        |
+| 3S                                 | 1020/1040             | 5,5        |
+| 48khz 1S 0802 19500kv deadtime 30  | 1125/1200             | 16         |
 
 If you want the maximum possible protection, you still need to find the lowest possible values for your particular type of quad:
 
