@@ -49,6 +49,10 @@ A layout of O_H_5 has a deadtime of 5 for example.
 
 | Motor Voltage                 | min/max startup power | Motor Idle |
 |-------------------------------|-----------------------|------------|
+| Motor Voltage                 | min/max startup power | Motor Idle |
+|-------------------------------|-----------------------|------------|
+| 4S and above                  | 1010/1020             | 5,5        |
+| 3S                            | 1020/1040             | 5,5        |
 | 48khz 1S 19500kv deadtime 30  | 1125/1200             | 16         |
 
 If you want the maximum possible protection, you still need to find the lowest possible values for your particular type of quad:
