@@ -6,7 +6,7 @@ See the [settings](Settings) page for information about Bluejay settings. Check 
 
 If you want to know if your specific hardware is supported or want to confirm your hardware working with Bluejay, check [the "tested hardware" page](Tested-Hardware).
 
-If your ESC can no longer be read via esc-configurator.com, check the [unbricking guide](Unbrick-ESC) to learn how to recover from a bricked MCU.
+If your ESC can no longer be read via [esc-configurator.com](https://esc-configurator.com), check the [unbricking guide](Unbrick-ESC) to learn how to recover from a bricked MCU.
 
 ## Development
 
