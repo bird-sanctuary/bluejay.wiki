@@ -44,3 +44,17 @@ We run on donations made by individuals and companies - almost exclusively hardw
 Anyone can join and collaborate to improve the software. The aim of Bluejay is to provide users with an inexpensive, safe, and reliable ESC firmware option to help popularize FPV.
 
 Keep in mind, that there are new versions for a reason. Bugs from prior versions have been fixed, improvements have been made. If you are running into issues, please also consider re-evaluating your tune/settings.
+
+## Can I use other protocols than DSHOT?
+
+Unlike BLHeli_S, Bluejay does not support any traditional analog PWM based protocols.
+
+Currently, DShot is the only supported protocol allowing for a precise and reliable signal as well as modern features such as RPM telemetry.
+
+The following bitrates are supported:
+
+| Bitrate | ESC Support          |
+|---------|----------------------|
+| 150     | `BB1 (L)`            |
+| 300     | `BB1 (L)`, `BB2 (H, X)` |
+| 600     | `BB2 (H, X)`            |
