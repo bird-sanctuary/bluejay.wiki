@@ -4,7 +4,7 @@ Bluejay runs on ESCs based on the [EFM8 Busy Bee](https://www.silabs.com/mcu/8-b
 
 See the [settings](Settings) page for information about Bluejay settings. Check [setup](Setup) on how to configure specific Bluejay features. If you are running into issues, check the [FAQ](faq) or visit us on [Discord](https://discord.gg/phAmtxnMMN).
 
-If you want to know if your specific hardware is supported or want to confirm your hardware working with Bluejay, check [the "tested hardware" page](Tested-Hardware).
+If you want to know if your specific hardware is supported or want to confirm your hardware working with Bluejay, check [the "tested hardware" page](Tested-Hardware). Please help us expanding this list by adding hardware you own and on which you have successfully tested Bluejay.
 
 If your ESC can no longer be read via [esc-configurator.com](https://esc-configurator.com), check the [unbricking guide](Unbrick-ESC) to learn how to recover from a bricked MCU.
 
