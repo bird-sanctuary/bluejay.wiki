@@ -32,7 +32,7 @@ In this section we are going to give values that have worked for the testing tea
 
 > Worn batteries may affect to the necessary settings in your kwad. 
 
-
+These settings use static idle for maximum reliability. Dynamic idle may cause problems, please review the [[Dynamic Idle|Setup#dynamic-idle]] section
 
 ### Motor Voltage above 2S
 | Motor Voltage                      | min/max startup power | Motor Idle |
@@ -54,6 +54,9 @@ A layout of O_H_5 has a deadtime of 5 for example.
 
 #### Deadtime >25
 >Deadtimes greater than 20 are a special case, and can require a drastic increase in startup limits when kwad is powered at 1S and 2S. **Proceed with caution! You should not need values this high unless you have a high deadtime ESC! Using these settings on a low deadtime ESC will probably result in failure**
+
+>**Avoid dynamic idle on 1S and 2S**
+In current dynamic idle implementation, motor idle doesn't apply. On low voltage 1S kwads with high deadtime escs it makes harder to start the motors, so the only choice for pilots is to crank up min/max startup power **unadvertedly disabling motor protection**. In that case the risk of damaging the ESC is very high. 
 
 | Motor Voltage                      | min/max startup power | Motor Idle |
 |------------------------------------|-----------------------|------------|
@@ -88,6 +91,19 @@ If it is a close match to an entry above, please report any increases or decreas
 
 If there is no close match, proceed with caution. For a quad with a deadtime <25, any adjustment outside of +/- 10 from the most similar entry is likely too much and will reduce your startup protection. Make sure you have followed the steps around motor idle, and consider reporting as above.
 
+## Dynamic Idle
+>**Avoid dynamic idle on 1S and 2S**
+In current dynamic idle implementation, motor idle doesn't apply. On low voltage 1S kwads with high deadtime escs it makes harder to start the motors, so the only choice for pilots is to crank up min/max startup power **unadvertedly disabling motor protection**. In that case the risk of damaging the ESC is very high. 
+
+> Due to the open loop ESC operation of BlHeli type ESCs, dynamic idle is very risky as it will continue to increase the motor speed in response to additional load when hitting objects or crashing. This means that the motors will continue to operate at or beyond full load for an extended period of time, possibly damaging the ESC or the motors, during these crash scenarios.
+
+> Any testing of dynamic idle is done at your own risk. If you identify any issues with dynamic idle, an issue should be raised with the Betaflight team in the first instance. 
+
+Refer to the Betaflight documentation on dynamic idle for tuning information or Discord for community support:
+
+[Betaflight Tuning Dynamic Idle](https://betaflight.com/docs/wiki/archive/Tuning-Dynamic-Idle)
+
+[Betaflight Discord](https://discord.gg/XzM3a9HTsZ)
 # Extended DSHOT Telemetry - EDT
 Bluejay implements [EDT - external DSHOT telemetry](https://github.com/bird-sanctuary/extended-dshot-telemetry) on open extension of the DSHOT bi-directional telemetry functionality. This allows the ESC to send additional telemetry back to the flight controller and also allows for more advanced safety features like for example to wait for en EDT-Handshake before allowing the motors to be armed.
 
@@ -148,14 +164,4 @@ In order to make temperature protection work, the following steps are necessary 
 3. Set power rating in esc-configurator. Generally speaking this should always be 2S+, unless you have an AIO that is rated for 1S only, then it is very likely that the 1S setting is the correct one, but this is unfortunately not always the case. You will have to check this via the ESC Temperature OSD Element that you enabled in the step above.
 4. Check temperature reading - if they are in a sane range, you can enable temperature protection. A sane range would be ambient temperature +10-20 degrees. Keep in mind that it is likely that not all ESCs will read the same exact value, but they should be in the same ballpark. If the temp readings are 0 or on the upper limit of 255, then something is not correct, you can try changing the power rating and checking the measurements again.
 
-# Dynamic Idle
->**Risky/avoid on 1S and 2S**
-In current dynamic idle implementation, motor idle doesn't apply. On low voltage 1S kwads with high deadtime escs it makes harder to start the motors, so the only choice for pilots is to crank up min/max startup power **unadvertedly disabling motor protection**. In that case the risk of damaging the ESC is very high.
-
-> Due to the lack of closed loop operation, dynamic idle is very risky as it will continue to increase the motor speed in response to additional load when hitting objects or crashing. This means that the motors will continue to operate at or beyond full load for an extended period of time, possibly damaging the esc or the motors, during these crash scenarios.
-
-> Any testing of dynamic idle is done at your own risk. If you identify any issues with dynamic idle, an issue should be raised with the Betaflight team in the first instance. 
-
-Refer to the Betaflight documentation on dynamic idle for tuning information:
-[Betaflight Tuning Dynamic Idle](https://betaflight.com/docs/wiki/archive/Tuning-Dynamic-Idle)
 
