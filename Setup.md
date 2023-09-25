@@ -21,7 +21,7 @@ Should the motors not spin up when max startup power is applied, the motors are 
 
 ## Motor Idle
 
-Motor Idle also known as Digital Idle is a setting implemented in the flight controller firmware. This setting is very important, because as soon as the ESC realizes that motor is spinning it delegates the throttle authority to the flight controller, so if this setting is low the motor will stall and stop after being spooled up.
+Motor Idle also known as Digital Idle is a setting implemented in the flight controller firmware. This setting is very important, because as soon as the ESC realizes that motor is spinning it delegates the throttle authority to the flight controller, so if this setting is low the **motor will stall and stop after being spooled up**.
 
 ## Recommended settings
 
@@ -33,6 +33,8 @@ In this section we are going to give values that have worked for the testing tea
 > Worn batteries may affect to the necessary settings in your kwad. 
 
 These settings use static idle for maximum reliability. Dynamic idle may cause problems, please review the [[Dynamic Idle|Setup#dynamic-idle]] section
+
+If you want the maximum possible protection, you still need to confirm these are the lowest realistic values for your particular type of quad - see [[Setting Min/Max Startup Limits and Motor Idle Settings | Setup#setting-minmax-startup-limits-and-motor-idle-settings]]
 
 ### Motor Voltage above 2S
 | Motor Voltage                      | min/max startup power | Motor Idle |
@@ -53,16 +55,20 @@ A layout of O_H_5 has a deadtime of 5 for example.
 | 48khz 1S 0603 17000kv deadtime 20  | 1090/1150             | 10         |
 
 #### Deadtime >25
->Deadtimes greater than 20 are a special case, and can require a drastic increase in startup limits when kwad is powered at 1S and 2S. **Proceed with caution! You should not need values this high unless you have a high deadtime ESC! Using these settings on a low deadtime ESC will probably result in failure**
+Deadtimes greater than 25 can require a drastic increase in startup limits when kwad is powered at 1S and 2S. 
+
+>**Proceed with caution!** It is recommended to check whether you can lower the limits for your particular quad, see [[Setting Min/Max Startup Limits and Motor Idle Settings | Setup#setting-minmax-startup-limits-and-motor-idle-settings]]
 
 >**Avoid dynamic idle on 1S and 2S**
 In current dynamic idle implementation, motor idle doesn't apply. On low voltage 1S kwads with high deadtime escs it makes harder to start the motors, so the only choice for pilots is to crank up min/max startup power **unadvertedly disabling motor protection**. In that case the risk of damaging the ESC is very high. 
+
+> Using these settings on a low deadtime ESC or above 1S/2S **will result in no motor protection**
 
 | Motor Voltage                      | min/max startup power | Motor Idle |
 |------------------------------------|-----------------------|------------|
 | 48khz 1S 0802 19500kv deadtime 30  | 1125/1200             | 16         |
 
-If you want the maximum possible protection, you still need to find the lowest possible values for your particular type of quad:
+
 
 ## Setting Min/Max Startup Limits and Motor Idle Settings
 > For all values: Remember the goal is to **find lowest values to give the maximum risk reduction**.
@@ -82,14 +88,18 @@ Increase motor idle or max startup maximum startup power by 10.
 ### Major difference from startup limits listed
 As each setup is different, some variation may be observed. However too much variation can indicate a problem. 
 
+
+
 For any difference greater than +/- 10 from a similar quad in the table above:
 > **Perform a detailed hardware inspection before proceeding (check solder joints, wires, motor bolts. bearings etc)**
-
-Testing with crashed quads has shown they normally do not require an increase in the startup limits.
 
 If it is a close match to an entry above, please report any increases or decreases to the team on Discord or as a Github issue. Please include a screenshot of your ESC settings from ESC-Configurator, and a `diff all` from your flight controller. This may help catch an issue early before it does damage to your ESC or another users.
 
 If there is no close match, proceed with caution. For a quad with a deadtime <25, any adjustment outside of +/- 10 from the most similar entry is likely too much and will reduce your startup protection. Make sure you have followed the steps around motor idle, and consider reporting as above.
+
+* Testing with crashed quads has shown they normally do not require an increase in the startup limits.
+
+* Lower KV motor/prop combo may require increased startup power at 1S/2S as demonstrated in the table above
 
 ## Dynamic Idle
 >**Avoid dynamic idle on 1S and 2S**
