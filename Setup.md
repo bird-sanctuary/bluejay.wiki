@@ -102,18 +102,17 @@ If there is no close match, proceed with caution. For a quad with a deadtime <25
 * Lower KV motor/prop combo may require increased startup power at 1S/2S as demonstrated in the table above
 
 ## Dynamic Idle
->**Avoid dynamic idle on 1S and 2S**
-In current dynamic idle implementation, motor idle doesn't apply. On low voltage 1S kwads with high deadtime escs it makes harder to start the motors, so the only choice for pilots is to crank up min/max startup power **unadvertedly disabling motor protection**. In that case the risk of damaging the ESC is very high. 
 
-> Due to the open loop ESC operation of BlHeli type ESCs, dynamic idle is very risky as it will continue to increase the motor speed in response to additional load when hitting objects or crashing. This means that the motors will continue to operate at or beyond full load for an extended period of time, possibly damaging the ESC or the motors, during these crash scenarios.
+>**ATTENTION:** Avoid dynamic idle on 1S and 2S!
 
-> Any testing of dynamic idle is done at your own risk. If you identify any issues with dynamic idle, an issue should be raised with the Betaflight team in the first instance. 
+In the current dynamic idle implementation, motor idle does not apply. On low voltage 1S kwads with high deadtime ESCs it is harder to start the motors, so the only choice for pilots is to crank up min/max startup power **inadvertently disabling motor protection**. In that case the risk of damaging the ESC is very high. 
 
-Refer to the Betaflight documentation on dynamic idle for tuning information or Discord for community support:
+Due to the open loop ESC operation of BlHeli type ESCs, dynamic idle is very risky as it will continue to increase the motor speed in response to additional load when hitting objects or crashing. This means that the motors will continue to operate at or beyond full load for an extended period of time, possibly damaging the ESC or the motors, during these crash scenarios.
 
-[Betaflight Tuning Dynamic Idle](https://betaflight.com/docs/wiki/archive/Tuning-Dynamic-Idle)
+Any testing of **dynamic idle is done at your own risk**. If you identify any issues with dynamic idle, an issue should be raised with the Betaflight team in the first instance. 
 
-[Betaflight Discord](https://discord.gg/XzM3a9HTsZ)
+Refer to the [Betaflight documentation on dynamic idle for tuning information](https://betaflight.com/docs/wiki/archive/Tuning-Dynamic-Idle) or [Discord](https://discord.gg/XzM3a9HTsZ) for community support.
+
 # Extended DSHOT Telemetry - EDT
 Bluejay implements [EDT - external DSHOT telemetry](https://github.com/bird-sanctuary/extended-dshot-telemetry) on open extension of the DSHOT bi-directional telemetry functionality. This allows the ESC to send additional telemetry back to the flight controller and also allows for more advanced safety features like for example to wait for en EDT-Handshake before allowing the motors to be armed.
 
