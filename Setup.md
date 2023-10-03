@@ -50,6 +50,7 @@ A layout of O_H_5 has a deadtime of 5 for example.
 | Motor Voltage                      | min/max startup power | Motor Idle |
 |------------------------------------|-----------------------|------------|
 | 48khz 1S 0802 19500kv deadtime 5   | 1080/1120             | 9          |
+| 48khz 1S 1102 22000kv deadtime 5   | 1020/1040            | 5.5         |
 | 48khz 1S 0702 28500kv deadtime 5   | 1040/1060             | 8          |
 | 48khz 1S 0702 32500kv deadtime 10  | 1050/1070             | 8          |
 | 48khz 1S 0603 17000kv deadtime 20  | 1090/1150             | 10         |
