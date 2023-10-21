@@ -76,6 +76,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | JHEMCU EM40A | v0.16 | 6s | 24kHz, bidir Dshot300, flying nicely on a race copter with BF 4.3.1 and karate tune |
 | Mamba F30 Mini | v0.13 | 2S-5S |  |
 | Mamba F40 | v0.14 | 6S | 48kHz causes low throttle oscillations. Can be mitigated in Betaflight with `set thrust_linear = 25`. On 24kHz + Dshot600 - no issues |
+| Mamba F40_BLS Mini | v0.19 | 4S | PWM 48kHz, Dshot600, Motor Timing 22.5° |
 | Mamba F40 | v0.12 | 4S | |
 | Mamba F40 Mini | v0.13 | 6S | |
 | Mamba F40 Mini | v0.16 | 6S | 24kHz, Dshot600, Motor Timing 15° |
