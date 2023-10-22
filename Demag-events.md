@@ -38,7 +38,7 @@ In order to be able to understand how commutation works it is important to know 
 
 # How can desyncs be reduced when demag event times are large?
 
-Demag event times depend on the current the motor is handling bigger motors can handle more current, but also if the motor spins slower T1 & T4 have less chance to step over zero cross event, so bigger propeller pitch may help.
+Demag event times depend on the current the motor is handling. Bigger motors can handle more current, but also if the motor spins slower T1 & T4 have less chance to step over zero cross event, so bigger propeller pitch may help.
 
 # What how can demag events be monitored?
 
