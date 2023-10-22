@@ -1,6 +1,6 @@
 # Commutation event, demagnetization event and zero crossing event
 
-Credits: David Swanson
+Credits: David Swanson, Embedded.com
 
 The controller software monitors three events which occur during rotor rotation. These three events are Commutation,Demagnetization,and Zero 
 Crossing. These events always happen in a set sequence.
@@ -28,3 +28,20 @@ Relationship between Commutation, Demagnetization, and ZeroCrossing Events.
 
 In the image T1 & T4 are the demagnetization events when back EMF is monitored with a scope. Phase commutation event is produced at the beginning of T1 and T4. Zero crossing event is produced when back EMF crosses the middle point between vmin and vmax. Effects produced by PWM commutation are discarded.
 
+Demagnetization event time T1 & T4 length vary depending on the current and speed. T1 & T4 times can be a meassure of the load of the kwad is standing. If the kwad load is high T1 and T4 will be longer, because it has to generate more thrust (hence motors need to handle more current) to be in the air.
+
+Depending on the maneuver the kwad is performing the motors will need to generate more thrust and handle more current, so for this reason some times T1 & T4 times will be longer.
+
+# Why all this matters?
+
+In order to be able to understand how commutation works it is important to know how dependent is of demag event time. If T1 and T4 times are too long they will step over zero cross event, so the ESC cannot calculate the correct timing to perform calculation, and desyncs happen.
+
+# How can desyncs be reduced when demag event times are large?
+
+Demag event times depend on the current the motor is handling bigger motors can handle more current, but also if the motor spins slower T1 & T4 have less chance to step over zero cross event, so bigger propeller pitch may help.
+
+# What how can demag events be monitored?
+
+Using EDT (extended dshot telemetry) Bluejay sends demag metric together with other telemetry data like temperature and max inflight demag metric. Demag metric can be monitored and logged, so this way it is possible to know if the motors and propellers are suitable for our application.
+
+Demag metric is mapped into ESC stress level signals in frames 6 and 7 of EDT (extended dshot telemetry): https://github.com/bird-sanctuary/extended-dshot-telemetry#edt-frames
