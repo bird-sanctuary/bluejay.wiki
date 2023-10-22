@@ -28,7 +28,7 @@ Relationship between Commutation, Demagnetization, and ZeroCrossing Events.
 
 In the image T1 & T4 are the demagnetization events when back EMF is monitored with a scope. Phase commutation event is produced at the beginning of T1 and T4. Zero crossing event is produced when back EMF crosses the middle point between vmin and vmax. Effects produced by PWM commutation are discarded.
 
-Demagnetization event time T1 & T4 length vary depending on the current and speed. T1 & T4 times can be a meassure of the load of the kwad is standing. If the kwad load is high T1 and T4 will be longer, because it has to generate more thrust (hence motors need to handle more current) to be in the air.
+Demagnetization event time T1 & T4 length vary depending on the current and speed. T1 & T4 times can be a meassure of the load when the kwad is hovering. If the kwad load is high T1 and T4 will be longer, because it has to generate more thrust (hence motors need to handle more current) to be in the air.
 
 Depending on the maneuver the kwad is performing the motors will need to generate more thrust and handle more current, so for this reason some times T1 & T4 times will be longer.
 
