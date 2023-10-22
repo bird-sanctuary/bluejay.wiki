@@ -40,7 +40,7 @@ In order to be able to understand how commutation works it is important to know 
 
 Demag event times depend on the current the motor is handling. Bigger motors can handle more current, but also if the motor spins slower T1 & T4 have less chance to step over zero cross event, so bigger propeller pitch may help.
 
-Bluejay keeps internally a demag metric to check how well demag events lengths are. This metric is used to recognize desyncs using the demag compensation threshold, so setting demag compensation to high may help with desyncs, at the expense of performance drop, because when no demag event followed by a zero cross is found in a commutation step what happens is that power is cut until next dshot frame arrives.
+Bluejay keeps internally a demag metric to check how well demag events lengths are. This metric is used to recognize desyncs using the demag compensation threshold, so setting demag compensation to high may help with desyncs, at the expense of performance, because when no demag event followed by a zero cross is found in a commutation step what happens is that power is cut until next dshot frame arrives.
 
 # How can demag events be monitored?
 
