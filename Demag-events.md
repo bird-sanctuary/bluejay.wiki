@@ -44,8 +44,7 @@ Demag event times can be high on hard acceleration, because motor draws more cur
 
 Bluejay keeps internally a demag metric to check how well demag events lengths are. This metric is used to recognize desyncs using the demag compensation threshold, so setting **Demag Compensation** to high may help with desyncs, at the expense of performance, because when no demag event followed by a zero cross is found in a commutation step what happens is that power is cut until next dshot frame arrives.
 
-![imagen](https://github.com/bird-sanctuary/bluejay/assets/2889851/9992f437-12ca-42a8-890f-e66260a2bfe9)
-
+![imagen](https://github.com/bird-sanctuary/bluejay/assets/2889851/dfb502fa-0e7c-4651-869b-6c2311d4a985)
 
 # How can demag events be monitored?
 
