@@ -26,5 +26,5 @@ Relationship between Commutation, Demagnetization, and ZeroCrossing Events.
 
 ![imagen](https://github.com/bird-sanctuary/bluejay/assets/2889851/168c744c-1170-4dc6-a7e8-5141ccbb5184)
 
-In the image T1 & T4 are the demagnetization events when back EMF is monitored with a scope. The phase commutation event is produced at the beginning of T1 and T4. The zero crossing event is produced when back EMF crosses the middle point between vmin and vmax. Effects produced by pwm commutation are discarded.
+In the image T1 & T4 are the demagnetization events when back EMF is monitored with a scope. Phase commutation event is produced at the beginning of T1 and T4. Zero crossing event is produced when back EMF crosses the middle point between vmin and vmax. Effects produced by PWM commutation are discarded.
 
