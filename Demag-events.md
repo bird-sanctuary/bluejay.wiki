@@ -42,7 +42,7 @@ Demag event times depend on the current the motor is handling. Bigger motors can
 
 Demag event times can be high on hard acceleration, because motor draws more current during accelerations to fight against increasing air drag and rotor and propeller inertia. In that case Bluejay allows to control the rate at which the speed builds up setting **RPM Power Protection (rampup)**, at the expense of performance.
 
-Bluejay keeps internally a demag metric to check how well demag events lengths are. This metric is used to recognize desyncs using the demag compensation threshold, so setting **demag compensation** to high may help with desyncs, at the expense of performance, because when no demag event followed by a zero cross is found in a commutation step what happens is that power is cut until next dshot frame arrives.
+Bluejay keeps internally a demag metric to check how well demag events lengths are. This metric is used to recognize desyncs using the demag compensation threshold, so setting **Demag Compensation** to high may help with desyncs, at the expense of performance, because when no demag event followed by a zero cross is found in a commutation step what happens is that power is cut until next dshot frame arrives.
 
 ![imagen](https://github.com/bird-sanctuary/bluejay/assets/2889851/9992f437-12ca-42a8-890f-e66260a2bfe9)
 
