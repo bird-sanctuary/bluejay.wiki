@@ -2,7 +2,7 @@
 
 Credits: David Swanson
 
-The controller software monitors three events which occur during rotor rotation. These three events are Commutation, Demagnetization,and Zero 
+The controller software monitors three events which occur during rotor rotation. These three events are Commutation,Demagnetization,and Zero 
 Crossing. These events always happen in a set sequence.
 
 The Commutation event (C-event) occurs when the controller steps to the next phase. The act of commutating to the next step will cause a voltage spike in the just-turned-off phase to appear due to the winding inductance.
@@ -23,4 +23,8 @@ the sequence of C-event, D-event, Z-event (and back to C-event) to keep the roto
 ![imagen](https://github.com/bird-sanctuary/bluejay/assets/2889851/f2891112-70cb-4a32-a0f1-39ac609fd03b)
 
 Relationship between Commutation, Demagnetization, and ZeroCrossing Events.
+
+![imagen](https://github.com/bird-sanctuary/bluejay/assets/2889851/168c744c-1170-4dc6-a7e8-5141ccbb5184)
+
+In the image T1 & T4 are the demagnetization events when back EMF is monitored with a scope. The phase commutation event is produced at the beginning of T1 and T4. The zero crossing event is produced when back EMF crosses the middle point between vmin and vmax. Effects produced by pwm commutation are discarded.
 
