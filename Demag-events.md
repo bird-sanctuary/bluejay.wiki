@@ -16,6 +16,7 @@ Otherwise, this inductive spike looks like a zero crossing event has already occ
 the Demagnetization event (or D-event).
  
 ![imagen](https://github.com/bird-sanctuary/bluejay/assets/2889851/f2891112-70cb-4a32-a0f1-39ac609fd03b)
+
 Relationship between Commutation, Demagnetization, and ZeroCrossing Events.
 
 The next event in the sequence is the Zero Crossing event (or Z-event). The controller monitors the unused phase to determine when the BEMF crosses zero (or near zero) Volts. This event tells the controller where the rotor is.
