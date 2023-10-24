@@ -1,7 +1,5 @@
 # Commutation event, demagnetization event and zero crossing event
 
-Credits: David Swanson, Embedded.com
-
 The controller software monitors three events which occur during rotor rotation. These three events are Commutation,Demagnetization,and Zero 
 Crossing. These events always happen in a set sequence.
 
@@ -51,3 +49,7 @@ Bluejay keeps internally a demag metric to check how well demag events lengths a
 Using EDT (extended dshot telemetry) Bluejay sends demag metric together with other telemetry data like temperature and max inflight demag metric. Demag metric can be monitored and logged, so this way it is possible to know if the motors and propellers are suitable for our application.
 
 Demag metric is mapped into ESC stress level signals in frames 6 and 7 of EDT (extended dshot telemetry): https://github.com/bird-sanctuary/extended-dshot-telemetry#edt-frames
+
+# Credits
+
+David Swanson, Embedded.com
