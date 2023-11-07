@@ -21,6 +21,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | HappyModel Mobula6 ELRS| v0.19 | 1s | |
 | HappyModel Mobeetle6 ELRS| v0.20 (RC10) | 1s | 48 PWM, Diamond F4 - Betaflight 4.4.0 |
 | HappyModel Mobula7 ELRS| v0.16 | 1s | (Beginner) 96 PWM Frequency; Set Min/Max start power to maximum amounts for all motors to spin |
+| Happymodel Mobula7 ELRS| v0.19.2| 1s| 48k pwm frequency, set min to 1100 and max to 1200.  all motors need to be reversed in esc firmware |
 | NewBeeDrone AcroBee BLV3 | v0.14 - v0.16 | 1s | 48khz + DSHOT600. |
 | iFlight Protek35 | v0.14 | 4s |48kHz + DSHOT600 + 8kHz Gyro + 8kHz PID loop |
 | iFlight Nazgul5 V2 | v0.14 | 5s, 6s | (FPV begginer) only used the default settings. Not much of a difference, only feel smoother to me |
