@@ -93,7 +93,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | HakRC 20A 4in1| v0.16 | 4S | 48kHz + Dshot300 |
 | HGLRC Zeus 28A 4in1| v0.16 | 4S | F-H-40 bidir DS600 96k Eachine Shadow Fiend T1404 2750 KV motors. So far so good|
 | SpeedyBee 35A BLHeli_S Mini 4-in-1 | v0.16 | 4S
-| SpeedyBee BLS 50A 30x30 4-in-1 | v0.18 | 4S | DShot300 working, works with 96kHz, J-H-50, 0.19
+| SpeedyBee BLS 50A 30x30 4-in-1 | v0.18 | 4S / 6S | DShot300/600 working, works with 96kHz / 24khz, J-H-50, 0.19
 | Super_s BS06D 6A 4in1| v0.16 | 2S | 48kHz Ds600, drops out of the sky at 3.5 per cell, went back to Blheli_S
 
 ## Motors
