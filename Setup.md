@@ -45,8 +45,13 @@ If you want the maximum possible protection, you still need to confirm these are
 ### Motor Voltage at or below 2S
 For voltages at 1/2S, please find the deadtime of your ESC - one way to do this is looking at the layout inside ESC-Configurator, with a format x_y_nn, where nn is the deadtime.
 
+>**Proceed with caution!** It is recommended to check whether you can lower the limits for your particular quad, see [[Setting Min/Max Startup Limits and Motor Idle Settings | Setup#setting-minmax-startup-limits-and-motor-idle-settings]]
+
+>**Avoid dynamic idle on 1S and 2S**
+In current dynamic idle implementation, motor idle doesn't apply. On low voltage 1S kwads with high deadtime escs it makes harder to start the motors, so the only choice for pilots is to crank up min/max startup power **unadvertedly disabling motor protection**. In that case the risk of damaging the ESC is very high. 
+
 A layout of O_H_5 has a deadtime of 5 for example. 
-#### Deadtime <25
+#### Deadtime <30
 | Motor Voltage                      | min/max startup power | Motor Idle |
 |------------------------------------|-----------------------|------------|
 | 48khz 1S 0802 19500kv deadtime 5   | 1080/1120             | 9          |
@@ -55,13 +60,10 @@ A layout of O_H_5 has a deadtime of 5 for example.
 | 48khz 1S 0702 32500kv deadtime 10  | 1050/1070             | 8          |
 | 48khz 1S 0603 17000kv deadtime 20  | 1090/1150             | 10         |
 
-#### Deadtime >25
-Deadtimes greater than 25 can require a drastic increase in startup limits when kwad is powered at 1S and 2S. 
+#### Deadtime >=30
+Deadtimes starting around 30 can require a drastic increase in startup limits when kwad is powered at 1S and 2S. 
 
->**Proceed with caution!** It is recommended to check whether you can lower the limits for your particular quad, see [[Setting Min/Max Startup Limits and Motor Idle Settings | Setup#setting-minmax-startup-limits-and-motor-idle-settings]]
-
->**Avoid dynamic idle on 1S and 2S**
-In current dynamic idle implementation, motor idle doesn't apply. On low voltage 1S kwads with high deadtime escs it makes harder to start the motors, so the only choice for pilots is to crank up min/max startup power **unadvertedly disabling motor protection**. In that case the risk of damaging the ESC is very high. 
+Try one of the values from the table above **first**, **especially if you have an ESC near 30**. If they do not work, or your is significantly greater than 30, consider using the values below
 
 > Using these settings on a low deadtime ESC or above 1S/2S **will result in no motor protection**
 
