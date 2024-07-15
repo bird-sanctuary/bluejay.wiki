@@ -34,6 +34,9 @@ Depending on the maneuver the kwad is performing the motors will need to generat
 
 In order to be able to understand how commutation works it is important to know how dependent is of demag event time. If T1 and T4 times are too long they will step over zero cross event, so the ESC cannot calculate the correct timing to perform calculation, and desyncs happen.
 
+# What changed in Bluejay 0.20+?
+TBD
+
 # How can desyncs be reduced when demag event times are large?
 
 Demag event times depend on the current the motor is handling. Bigger motors can handle more current, but also if the motor spins slower T1 & T4 have less chance to step over zero cross event, so bigger propeller pitch may help. 
