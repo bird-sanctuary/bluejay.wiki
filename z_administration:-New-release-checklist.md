@@ -11,3 +11,4 @@ Using [git flow](https://danielkummer.github.io/git-flow-cheatsheet/) workflow.
 * [ ] Update release notes (a short summary of the included PRs will be automatically generated)
 * [ ] Remove pre-release marking
 * [ ] Make sure release is picked up from prod configurator and can be flashed
+* [ ] Prepare new dev branch by bumping bugfix version
