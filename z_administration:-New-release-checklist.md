@@ -8,5 +8,5 @@ Using [git flow](https://danielkummer.github.io/git-flow-cheatsheet/) workflow.
 * [ ] Wait for assets to be build and new release to be automatically created
 * [ ] Double check that assests have been attached
 * [ ] Make sure prod configurator picks up the latest pre-release
-* [ ] Update release notes - Short summary of the included PRs will be automatically generated
+* [ ] Update release notes (a short summary of the included PRs will be automatically generated)
 * [ ] Remove pre-release marking
