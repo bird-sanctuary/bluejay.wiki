@@ -23,8 +23,18 @@ https://www.mouser.com/pdfDocs/AN13000.pdf
 
 ## Building from source
 The Bluejay source code is turned into a firmware binary using the [Keil A51 assembler](https://www.keil.com/support/man/docs/a51/). This section can be used even if you don't have the full dev environment set up as described in the step above.
+### Installing dependencies
 
+On debian-based systems:
+
+    dpkg --add-architecture i386 
+    apt-get install -y wget wine wine32 make git
+
+For using the docker toolchain, it is important only 32bit wine is installed using `wine wine32`
+If you only plan on using the makefile, both will be installed by specifying `wine` only.
 ### Obtaining the toolchain
+
+
 To obtain the toolchain, [download the C51 package from Keil](https://www.keil.com/demo/eval/c51.htm). Run it with wine:
 
     wine c51v960a.exe
@@ -42,8 +52,18 @@ Go to `File` -> `License Management` note your `Computer ID`.
 With this information, you can request a license key on the [Keil license installation page](https://www.keil.com/license/install.htm). In the CID field, you need to enter the Computer ID which uVision showed you in the previous step.
 
 The license ID will be sent to you via E-Mail, once received you paste it into the LIC field, press "Add LIC" and you are done.
+### Building via Make
 
-### Building
+    make help
+
+    Usage examples
+    ================================================================
+    make all                                 # Build all targets
+    make LAYOUT=A MCU=H DEADTIME=5 PWM=24    # Build a single target
+
+
+
+### Building via Docker
 For your convenience, a Docker Image is provided that will set up the toolchain. For this to work you need to have completed the step [Registering via Wine](#registering-via-wine) and your ```.wine``` directory has to be copied to the tools directory.
 
 > The `.wine` directory can be deleted from the tools directory after the docker image has been created.
