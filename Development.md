@@ -81,11 +81,24 @@ or a specific target if you chose to:
     ./build.sh -l A -m H -d 0 -p 96
 
 If a specific target is chosen, all parameters need to be provided: layout, MCU, deadtime, and PWM.
-## Building from source with custom defaults
-Loading custom default at compile time is supported in v0.21+. This is useful for flashing multiple identical builds with custom startup power settings etc.
 
-Make a copy of the default settings located at `src/Settings/BluejaySettings.asm` and place it into a directory of your choice.
-Pass the option `-c <custom settings dir path>` into `./build.sh`
+## Building from source with custom defaults
+
+Loading custom default at compile time is supported in v0.21.1. This is useful for flashing multiple identical builds with custom startup power settings etc.
+Make a copy of the default settings located at `src/Settings/BluejaySettings.asm` like so:
+```
+cd <your repository folder>
+mkdir user
+cp -r /src/Settings/ user/
+```
+This creates the directory `user/Settings` where you can edit settings accordingly.
+
+The directory has to be in the cloned repository to be included in the default Docker mount.
+The user directory is ignored by Git.
+ 
+Pass the option `-c <custom settings dir path>` into `./build.sh`, for example:
+
+`./build.sh -l J -m H -d 0 -p 48 -c user/Settings` for the above directory
 
 ## Hardware setup
 
