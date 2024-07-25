@@ -165,3 +165,7 @@ play_beep_melody_loop:
     ; Read current location at Eep_Pgm_Beep_Melody to Temp4...
     clr  A
 ```
+
+## Other material
+### Investigation into porting to SDCC
+https://github.com/bird-sanctuary/bluejay/issues/37
