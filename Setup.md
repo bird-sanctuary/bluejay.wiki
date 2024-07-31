@@ -69,7 +69,7 @@ Try one of the values from the table above **first**, **especially if you have a
 
 | Motor Voltage                      | min/max startup power | Motor Idle |
 |------------------------------------|-----------------------|------------|
-| 48khz 1S 0802 19500kv deadtime 30  | 1125/1200             | 16         |
+| 48khz 1S 0802 19500kv deadtime 70  | 1125/1200             | 16         |
 
 
 
