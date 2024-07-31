@@ -60,10 +60,10 @@ A layout of O_H_5 has a deadtime of 5 for example.
 | 48khz 1S 0702 32500kv deadtime 10  | 1050/1070             | 8          |
 | 48khz 1S 0603 17000kv deadtime 20  | 1090/1150             | 10         |
 
-#### Deadtime >=30
-Deadtimes starting around 30 can require a drastic increase in startup limits when kwad is powered at 1S and 2S. 
+#### Deadtime >=50
+Deadtimes starting around 50 can require a drastic increase in startup limits when kwad is powered at 1S and 2S. 
 
-Try one of the values from the table above **first**, **especially if you have an ESC near 30**. If they do not work, or your is significantly greater than 30, consider using the values below
+Try one of the values from the table above **first**, **especially if you have an ESC near 50**. If they do not work, or your is significantly greater than 30, consider using the values below
 
 > Using these settings on a low deadtime ESC or above 1S/2S **will result in no motor protection**
 
