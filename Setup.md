@@ -47,8 +47,13 @@ For voltages at 1/2S, please find the deadtime of your ESC - one way to do this 
 
 >**Proceed with caution!** It is recommended to check whether you can lower the limits for your particular quad, see [[Setting Min/Max Startup Limits and Motor Idle Settings | Setup#setting-minmax-startup-limits-and-motor-idle-settings]]
 
->**Avoid dynamic idle on 1S and 2S**
-In current dynamic idle implementation, motor idle doesn't apply. On low voltage 1S kwads with high deadtime escs it makes harder to start the motors, so the only choice for pilots is to crank up min/max startup power **unadvertedly disabling motor protection**. In that case the risk of damaging the ESC is very high. 
+
+>**ATTENTION:** Avoid dynamic idle on 1S and 2S prior to Betaflight 4.5! 
+
+Prior to Betaflight 4.5, users with low voltage 1S/2S craft and dynamic idle would find it is harder to start the motors, and mistakenly crank up min/max startup power **inadvertently disabling motor protection**. In that case the risk of damaging the ESC is very high. 
+
+> With Betaflight 4.5, a parameter was introduced that should alleviate this concern, see https://github.com/betaflight/betaflight/pull/12432
+It is suggested to use the motor idle value provided as the dynamic idle start value, see  [[Dynamic Idle|Setup#dynamic-idle]] section for further information
 
 A layout of O_H_5 has a deadtime of 5 for example. 
 #### Deadtime <30
@@ -105,13 +110,13 @@ If there is no close match, proceed with caution. For a quad with a deadtime <25
 * Lower KV motor/prop combo may require increased startup power at 1S/2S as demonstrated in the table above
 
 ## Dynamic Idle
-> **Dynamic idle introduces extra risk of ESC and/or motor failure in props blocked crash scenarios**
+> **Dynamic idle introduces extra risk of ESC and/or motor failure in props blocked scenarios**
 
 Due to the lack of current protection/feedback on BlHeli type ESCs, dynamic idle can be risky as it will continue to increase the motor speed in response to additional load when hitting objects or crashing. This means that the motors could continue to operate at or beyond full load for an extended period of time, possibly damaging the ESC or the motors, during these crash scenarios.
 
 >**ATTENTION:** Avoid dynamic idle on 1S and 2S prior to Betaflight 4.5!
 
-Prior to Betaflight 4.5, users with low voltage 1S craft with high deadtime ESCs would find it is harder to start the motors, so the only choice for pilots was to crank up min/max startup power **inadvertently disabling motor protection**. In that case the risk of damaging the ESC is very high. 
+Prior to Betaflight 4.5, users with low voltage 1S/2S craft and dynamic idle would find it is harder to start the motors, and mistakenly crank up min/max startup power **inadvertently disabling motor protection**. In that case the risk of damaging the ESC is very high. 
 
 With Betaflight 4.5, a parameter was introduced that should alleviate this concern, see https://github.com/betaflight/betaflight/pull/12432
 
