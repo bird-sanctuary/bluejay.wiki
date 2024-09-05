@@ -117,7 +117,7 @@ With Betaflight 4.5, a parameter was introduced that should alleviate this conce
 
 For further information regarding dynamic idle, see the following resources: 
 
-[Betaflight documentation on dynamic idle for tuning information](https://betaflight.com/docs/wiki/archive/Tuning-Dynamic-Idle) 
+[Betaflight documentation on dynamic idle for tuning information](https://betaflight.com/docs/wiki/guides/current/dynamic-idle) 
 
 [Betaflight Discord](https://discord.gg/XzM3a9HTsZ)
 
