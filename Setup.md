@@ -30,9 +30,9 @@ In this section we are going to give values that have worked for the testing tea
 
 > These values will help increase the protection of the motors, but external events like crashings and jamming always affect to the durability of your hardware.
 
-> Worn batteries may affect to the necessary settings in your kwad. 
+> Worn batteries may affect to the necessary settings in your craft. 
 
-These settings use static idle for maximum reliability. Dynamic idle can introduce extra risk, please review the [[Dynamic Idle|Setup#dynamic-idle]] section
+These settings use static idle for maximum reliability. Dynamic idle can offer improved handling in several scenarios, but it can introduce extra risk, please review the [[Dynamic Idle|Setup#dynamic-idle]] section
 
 If you want the maximum possible protection, you still need to confirm these are the lowest realistic values for your particular type of quad - see [[Setting Min/Max Startup Limits and Motor Idle Settings | Setup#setting-minmax-startup-limits-and-motor-idle-settings]]
 
@@ -48,12 +48,15 @@ For voltages at 1/2S, please find the deadtime of your ESC - one way to do this 
 >**Proceed with caution!** It is recommended to check whether you can lower the limits for your particular quad, see [[Setting Min/Max Startup Limits and Motor Idle Settings | Setup#setting-minmax-startup-limits-and-motor-idle-settings]]
 
 
->**ATTENTION:** Avoid dynamic idle on 1S and 2S prior to Betaflight 4.5! 
 
-Prior to Betaflight 4.5, users with low voltage 1S/2S craft and dynamic idle would find it is harder to start the motors, and mistakenly crank up min/max startup power **inadvertently disabling motor protection**. In that case the risk of damaging the ESC is very high. 
+
+> **Avoid dynamic idle on 1S and 2S prior to Betaflight 4.5!**
+> Prior to Betaflight 4.5, users with low voltage 1S/2S craft and dynamic idle would find it is harder to start the motors, and mistakenly crank up min/max startup power **inadvertently disabling motor protection**. In that case the risk of damaging the ESC is very high. 
 
 > With Betaflight 4.5, a parameter was introduced that should alleviate this concern, see https://github.com/betaflight/betaflight/pull/12432
-It is suggested to use the motor idle value provided as the dynamic idle start value, see  [[Dynamic Idle|Setup#dynamic-idle]] section for further information
+It is suggested to use the motor idle value provided as the dynamic idle start value.
+
+> Dynamic idle can offer improved handling in several scenarios, but it can introduce extra risk, see  [[Dynamic Idle|Setup#dynamic-idle]] section for further information
 
 A layout of O_H_5 has a deadtime of 5 for example. 
 #### Deadtime <30
