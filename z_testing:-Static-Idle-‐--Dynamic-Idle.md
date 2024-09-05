@@ -1,4 +1,4 @@
-If you are running static idle, we are interested in the changes you need to make to switch to dynamic idle.
+If you are running static idle (preferably a higher value of >=8%), we are interested in the changes you need to make to switch to dynamic idle.
 
 ## Pre requisites:
 - You are running the latest Bluejay firmware
