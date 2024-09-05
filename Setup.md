@@ -105,9 +105,9 @@ If there is no close match, proceed with caution. For a quad with a deadtime <25
 * Lower KV motor/prop combo may require increased startup power at 1S/2S as demonstrated in the table above
 
 ## Dynamic Idle
-> **Dynamic idle introduces extra risk of ESC and/or motor failure in partially blocked crash scenarios**
+> **Dynamic idle introduces extra risk of ESC and/or motor failure in props blocked crash scenarios**
 
-Due to the open loop ESC operation of BlHeli type ESCs, dynamic idle is can be risky as it will continue to increase the motor speed in response to additional load when hitting objects or crashing. This means that the motors could continue to operate at or beyond full load for an extended period of time, possibly damaging the ESC or the motors, during these crash scenarios.
+Due to the lack of current protection/feedback on BlHeli type ESCs, dynamic idle can be risky as it will continue to increase the motor speed in response to additional load when hitting objects or crashing. This means that the motors could continue to operate at or beyond full load for an extended period of time, possibly damaging the ESC or the motors, during these crash scenarios.
 
 >**ATTENTION:** Avoid dynamic idle on 1S and 2S prior to Betaflight 4.5!
 
