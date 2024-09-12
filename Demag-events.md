@@ -1,7 +1,6 @@
 # Commutation event, demagnetization event and zero crossing event
 
-The controller software monitors three events which occur during rotor rotation. These three events are Commutation,Demagnetization,and Zero 
-Crossing. These events always happen in a set sequence.
+The controller software monitors three events which occur during rotor rotation. These three events are Commutation, Demagnetization, and Zero Crossing. These events always happen in a set sequence.
 
 The Commutation event (C-event) occurs when the controller steps to the next phase. The act of commutating to the next step will cause a voltage spike in the just-turned-off phase to appear due to the winding inductance.
 
