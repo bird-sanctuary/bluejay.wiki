@@ -6,6 +6,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 |-----|-----------------|-------|-------|
 | BETAFPV Meteor 75 | v0.16 | 1S | 96PWM, DSHOT300, Min start power increased to 1100, reflashed single motor that would not spin. |
 | BETAFPV Meteor 65 Pro (2022) | v0.18.1 | 1S | 96kHz |
+| BETAFPV Pavo20 PRO | v0.21 | 3S | DSHOT300, Min start power increased to 1100, reflashed all motors - would not spin. |
 | Eachine US65 Pro | v0.14 | 2S | |
 | Eachine AE65 | v0.14/v0.19.2 | 1S | 48kHz (v0.19), min star power increased to 1100 |
 | Eachine Tyro79 | v0.14 | 3S | |
@@ -29,6 +30,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | iFlight Nazgul5 V2 | v0.16 | (3s for editting settings on computer, no flight done) 4s, 5s, 6s | (FPV beginner) 48kHz default settings. Motors don't get hot with a "cinematic"/cruising flight(I was only testing my new antenna combo) |
 | iFlight Nazgul5 v2 | v0.19.2 | 6s | 48khz + Bi-directional DSHOT300 - Betaflight 4.4 - No hot motors, flawless telemetry data - smoother flight. |
 | Darwin Babyape Pro| v0.16,v0.19.2 | 3S | 48kHz, Bi-directional Dshot600(BF 4.2)  Dshot300(BF 4.3) Dshot300(BF 4.4) |
+| GEPRC CineLog35 | v0.21 | 6S | 96PWM, DSHOT300, Min start power increased to 1100, reflashed motors - would not spin. |
 | GEPRC Cinebot30 | v0.19 | 4S | 48khz, DSHOT600, only had to reverse two motors after I flashed which are 1 and 4. Check your Cinebot's motors individually to be sure that they are spinning the right directions.|
 | GEPRC CineLog20 | v0.19 | 4S | 96khz, Bi-directional DSHOT300 - Betaflight 4.4, only had to reverse two motors after I flashed which are 2 and 3. Check your Cinelog's motors individually to be sure that they are spinning the right directions.|
 
