@@ -39,6 +39,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | AIO | Bluejay Version | Cells | Notes |
 |-----|-----------------|-------|-------|
 | iFlight Succex whoop edition | v0.14 | 2-3S | on Earlier versions 48Khz firmware causes yaw twitches |
+| iFlight Beast F7 V1.2 45A AIO | v0.21.0 | 6S ||
 | JHEMCU GHF420 AIO | v0.15 | 3S | Bi-directional Dshot300, 24k tail and main motors, E180 Helicopter running on Rotorflight firmware. Works great |
 | JHEMCU GHF411 Pro | v0.13 | 4S, 6S |  |
 | JHEMCU GHF13 AIO | v0.14 | 3S |  |
