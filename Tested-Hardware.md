@@ -10,6 +10,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | Eachine US65 Pro | v0.14 | 2S | |
 | Eachine AE65 | v0.14/v0.19.2 | 1S | 48kHz (v0.19), min star power increased to 1100 |
 | Eachine Tyro79 | v0.14 | 3S | |
+| Emax Cinehawk Mini | v0.18 | 3S-4S | 48kHz + DSHOT300 + 4kHz Gyro + 4kHz PID Loop |
 | Emax TinyhawkS/2| v0.14/v0.19.2 | 1S-2S | |
 | Emax Tinyhawk II Freestyle | v0.14 | 2S | 48kHz + DSHOT300 + 4kHz Gyro + 4kHz PID Loop|
 | Emax Tinyhawk III | v0.16 | 1S | 48/96kHz + DSHOT300.  96 PWM seems smoother when in acro and flying aggressively|
