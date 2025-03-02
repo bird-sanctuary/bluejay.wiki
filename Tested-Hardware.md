@@ -17,6 +17,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | Emax Nanohawk X | v0.16 | 1s | |
 | Flywoo Explorer LR4(Analog)| v0.14 | 4S | Problems with DSHOT150, DSHOT300 works |
 | Flywoo Firefly 1S Nano Baby | v0.16 | 1S | O-H-5 ESC, 96 PWM Frequency, min start power had to be increased to get motors spinning, also see Flywoo GOKU Versatile F4 5-IN-1 below |
+| Flywoo Firefly 1s Nano Baby v2 HdZero | v0.21 | 1s | Z-H-30 ESC, 48khz PWM Frequency (96khz did not work well), min and max startup increase to get motors to spin |
 | Flywoo Firefly 2S Nano Baby 20 | v0.19.2 | 2S | 96 PWM Frequency, min start power had to be increased to get motors spinning, Demag compensation had to be set to high or motors would stop above half throttle |
 | HappyModel Crux35 Analog | v0.16 | 3-4s | 48khz, Had to flash from bheli s due to rough running and hot motors. Running BlueJay defaults and works great |
 | HappyModel Mobula6 | v0.14 | 1s | |
@@ -65,7 +66,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | Flywoo GOKU Versatile F4 5-IN-1 | v0.14 | 1S | Don't flash Bluejay, it renders the ESCs useless and the motors only twitch a little. Recovery works via the C2 interface. <-- this is very likely user error. If you need help, feel free joining Discord|
 | Flywoo GOKU Versatile F4 5-IN-1 | v0.16 | 1S | Didn't see the above warning but flashed 0.16 48k, converted bl_s values for 1.25 rampup. worked great |
 | Flywoo GOKU 4-in-1 BS13A | v0.16 | 4S |
-| FLYWOOF405S_AIO | v0.21 | 1s | 48khz (96khz will not work well), increased min and max startup power | 
+| FLYWOOF405S_AIO | v0.21 | 1s | Z-H-30 ESC, 48khz PWM Frequency (96khz will not work well), increased min and max startup power | 
 | HGLRC Zeus5 AIO | v0.14 | 1-2S | Might need startup power increase on 48kHz with 1202.5 motors, but didn't test if that solves the occasional motor-hickups on start. |
 | HAKRC F7 AIO 40A | v0.14,v0.19.2 | 4S | 48kHz DSHOT600 |
 | Diatone Mamba MK1 AIO F722 FC 35A (External USB) | v0.19 | 4S | 24kHz DSHOT600 |
