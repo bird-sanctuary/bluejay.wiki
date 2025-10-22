@@ -109,3 +109,6 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | DYS 7A 1-2S BLHeli_S ESC v2.0| v0.21 | 2S | Layout F-H-70 runs on 96kHz with a SunnySky 1408 2600kV Motor (custom ZOHD Drift)
 
 ## Motors
+| Motor | Bluejay Version | Cells | Notes |
+|-----|-----------------|-------|-------|
+| XING 2207 1855 kv | v0.21 | 6S | The ringtone tones are slightly different from the configurator |
