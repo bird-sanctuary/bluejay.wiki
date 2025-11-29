@@ -59,6 +59,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | Happymodel DiamondF4 | v0.14 | 1S | |
 | Happymodel Diamond F4 FrSky V2.1 | v0.18 | 1S | 24khz. Flashed with BF 4.4.0 full chip erase enabled. Dshot300. Works as expected. But on my 75mm whoop I didn`t noticed much of the dynamic idle. Idle min value was set to 10 (1000rpm) |
 | Happymodel X12 Elrs | v0.19 | 1S | 96khz. Flashed with BF 4.4.0 full chip erase enabled. Dshot300. Minimum and Maximum Startup Power to max. (1125 and 1300) to get the rcinpower 802 27000kV Motors running. I think I have to set motor idle in Betaflight much higher too. Flighttimes much better now! |
+| Happymodel X12 SPI ELRS | v0.21 | 2S | |
 | Happymodel Crazybee X 2.1 | v0.14 | 2S | |
 | Happymodel Crazybee F4 Pro 2.0 | v0.16 | 2S | |
 | Happymodel Crazybee F4 Pro 3.0 | v0.16 | 2S | |
