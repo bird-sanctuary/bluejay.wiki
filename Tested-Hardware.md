@@ -32,6 +32,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | iFlight Nazgul5 V2 | v0.16 | (3s for editting settings on computer, no flight done) 4s, 5s, 6s | (FPV beginner) 48kHz default settings. Motors don't get hot with a "cinematic"/cruising flight(I was only testing my new antenna combo) |
 | iFlight Nazgul5 v2 | v0.19.2 | 6s | 48khz + Bi-directional DSHOT300 - Betaflight 4.4 - No hot motors, flawless telemetry data - smoother flight. |
 | Darwin Babyape Pro| v0.16,v0.19.2 | 3S | 48kHz, Bi-directional Dshot600(BF 4.2)  Dshot300(BF 4.3) Dshot300(BF 4.4) |
+| DarwinFPV Babyape Pro V2| v0.18,v0.21.0 | 2-3S | 96kHz,  min and max start power|
 | GEPRC CineLog35 v2 | v0.21 | 6S | 24kHz, DSHOT300,  it is much much quieter |
 | GEPRC Cinebot30 | v0.19 | 4S | 48khz, DSHOT600, only had to reverse two motors after I flashed which are 1 and 4. Check your Cinebot's motors individually to be sure that they are spinning the right directions.|
 | GEPRC CineLog20 | v0.19 | 4S | 96khz, Bi-directional DSHOT300 - Betaflight 4.4, only had to reverse two motors after I flashed which are 2 and 3. Check your Cinelog's motors individually to be sure that they are spinning the right directions.|
