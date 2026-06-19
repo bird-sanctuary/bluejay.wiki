@@ -28,7 +28,7 @@ Motor Idle also known as Digital Idle is a setting implemented in the flight con
 ## Setting Min/Max Startup Limits and Motor Idle Settings
 > For all values: Remember the goal is to **find lowest values to give the maximum risk reduction**.
 
-Use the values in the table below as a starting point. Arm the quad and observe the propeller behaviour.
+Use the values in the [[Recommended Settings|Setup#recommended-settings]] tables as a starting point. Arm the quad and observe the propeller behaviour.
 
 Observed propeller behaviour:
 * They spin and stop repeatedly - Increase motor idle by 3%. Check that dynamic idle is disabled.
@@ -40,10 +40,10 @@ Try reducing min/max startup power by 10 until they no longer start consistently
 * Fail to start when battery is low:
 Increase motor idle or max startup maximum startup power by 10.
 
-### Major difference from startup limits listed
+### Major difference from startup limits listed in [[Recommended Settings|Setup#recommended-settings]] tables
 As each setup is different, some variation may be observed. However too much variation can indicate a problem. 
 
-For any difference greater than +/- 10 from a similar quad in the table below:
+For any difference greater than +/- 10 from a similar quad in the [[Recommended Settings|Setup#recommended-settings]] tables:
 > **Perform a detailed hardware inspection before proceeding (check solder joints, wires, motor bolts. bearings etc)**
 
 If it is a close match to an entry above, please report any increases or decreases to the team on Discord or as a Github issue. Please include a screenshot of your ESC settings from ESC-Configurator, and a `diff all` from your flight controller. This may help catch an issue early before it does damage to your ESC or another users.
