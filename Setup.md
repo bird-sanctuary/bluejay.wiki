@@ -25,6 +25,35 @@ Should the motors not spin up when max startup power is applied, the motors are 
 
 Motor Idle also known as Digital Idle is a setting implemented in the flight controller firmware. This setting is very important, because as soon as the ESC realizes that motor is spinning it delegates the throttle authority to the flight controller, so if this setting is low the **motor will stall and stop after being spooled up**.
 
+## Setting Min/Max Startup Limits and Motor Idle Settings
+> For all values: Remember the goal is to **find lowest values to give the maximum risk reduction**.
+
+Use the values in the table below as a starting point. Arm the quad and observe the propeller behaviour.
+
+Observed propeller behaviour:
+* They spin and stop repeatedly - Increase motor idle by 3%. Check that dynamic idle is disabled.
+* Do not spin or weakly spin and stop - Increase both min/max startup power by 10.
+Repeat until motors start or they start and stop continuously.
+* Consistently spin on the initial values: 
+Try reducing min/max startup power by 10 until they no longer start consistently and then repeat the above.
+* Start and then stall in flight - It could potentially happen when motor idle is really low, so set motor idle to a convenient value.
+* Fail to start when battery is low:
+Increase motor idle or max startup maximum startup power by 10.
+
+### Major difference from startup limits listed
+As each setup is different, some variation may be observed. However too much variation can indicate a problem. 
+
+For any difference greater than +/- 10 from a similar quad in the table below:
+> **Perform a detailed hardware inspection before proceeding (check solder joints, wires, motor bolts. bearings etc)**
+
+If it is a close match to an entry above, please report any increases or decreases to the team on Discord or as a Github issue. Please include a screenshot of your ESC settings from ESC-Configurator, and a `diff all` from your flight controller. This may help catch an issue early before it does damage to your ESC or another users.
+
+If there is no close match, proceed with caution. For a quad with a deadtime <25, any adjustment outside of +/- 10 from the most similar entry is likely too much and will reduce your startup protection. Make sure you have followed the steps around motor idle, and consider reporting as above.
+
+* Testing with crashed quads has shown they normally do not require an increase in the startup limits.
+
+* Lower KV motor/prop combo may require increased startup power at 1S/2S as demonstrated in the table below
+
 ## Recommended settings
 
 In this section we are going to give values that have worked for the testing team to give you the maximum protection of your motors and ESCs. 
@@ -80,39 +109,6 @@ Try one of the values from the table above **first**, **especially if you have a
 | Motor Voltage                      | min/max startup power | Motor Idle |
 |------------------------------------|-----------------------|------------|
 | 48khz 1S 0802 19500kv deadtime 70  | 1125/1200             | 16         |
-
-
-
-## Setting Min/Max Startup Limits and Motor Idle Settings
-> For all values: Remember the goal is to **find lowest values to give the maximum risk reduction**.
-
-Use the values in the table above as a starting point. Arm the quad and observe the propeller behaviour.
-
-Observed propeller behaviour:
-* They spin and stop repeatedly - Increase motor idle by 3%. Check that dynamic idle is disabled.
-* Do not spin or weakly spin and stop - Increase both min/max startup power by 10.
-Repeat until motors start or they start and stop continuously.
-* Consistently spin on the initial values: 
-Try reducing min/max startup power by 10 until they no longer start consistently and then repeat the above.
-* Start and then stall in flight - It could potentially happen when motor idle is really low, so set motor idle to a convenient value.
-* Fail to start when battery is low:
-Increase motor idle or max startup maximum startup power by 10.
-
-### Major difference from startup limits listed
-As each setup is different, some variation may be observed. However too much variation can indicate a problem. 
-
-
-
-For any difference greater than +/- 10 from a similar quad in the table above:
-> **Perform a detailed hardware inspection before proceeding (check solder joints, wires, motor bolts. bearings etc)**
-
-If it is a close match to an entry above, please report any increases or decreases to the team on Discord or as a Github issue. Please include a screenshot of your ESC settings from ESC-Configurator, and a `diff all` from your flight controller. This may help catch an issue early before it does damage to your ESC or another users.
-
-If there is no close match, proceed with caution. For a quad with a deadtime <25, any adjustment outside of +/- 10 from the most similar entry is likely too much and will reduce your startup protection. Make sure you have followed the steps around motor idle, and consider reporting as above.
-
-* Testing with crashed quads has shown they normally do not require an increase in the startup limits.
-
-* Lower KV motor/prop combo may require increased startup power at 1S/2S as demonstrated in the table above
 
 ## Dynamic Idle
 > **Dynamic idle introduces extra risk of ESC and/or motor failure in props blocked scenarios**
