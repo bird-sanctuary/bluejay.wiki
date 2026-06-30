@@ -22,6 +22,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | HappyModel Crux35 Analog | v0.16 | 3-4s | 48khz, Had to flash from bheli s due to rough running and hot motors. Running BlueJay defaults and works great |
 | HappyModel Mobula6 | v0.14 | 1s | |
 | HappyModel Mobula6 ELRS| v0.19 | 1s | |
+| HappyModel Mobula6 Race HDZero ELRS| v0.21 | 1s | 48 kHz, had to increase Min/Max start power to 1100/1200 |
 | HappyModel Mobeetle6 ELRS| v0.20 (RC10) | 1s | 48 PWM, Diamond F4 - Betaflight 4.4.0 |
 | HappyModel Mobula7 ELRS| v0.16 | 1s | (Beginner) 96 PWM Frequency; Set Min/Max start power to maximum amounts for all motors to spin |
 | Happymodel Mobula7 ELRS| v0.19.2| 1s| 48k pwm frequency, set min to 1100 and max to 1200.  all motors need to be reversed in esc firmware |
@@ -75,6 +76,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | HAKRC F7 AIO 40A | v0.14,v0.19.2 | 4S | 48kHz DSHOT600 |
 | Diatone Mamba MK1 AIO F722 FC 35A (External USB) | v0.19 | 4S | 24kHz DSHOT600 |
 | Foxeer Reaper AIO V4 F745 MPU6000 45A Bluejay BLS | v0.19 | 4S | 96khz, BF 4.5.0, DSHOT600 |
+| HDZero AIO5 | v0.21 | 1S | 48 kHz, BetaFlight 4.5.1, DSHOT300 |
 
 ## ESCs
 
