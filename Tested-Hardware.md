@@ -84,6 +84,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 |-----|-----------------|-------|-------|
 | Aikon 30A V3.1 | v0.14 - 0.16 | 3S | Tested using DSHOT 600 @ 24 & 48 KHz |
 | Cyclone 35A 2-6S BlHeli_S | v0.18.1-v0.19.2 | 4S | 24kHz-49kHz, Dshoot600 |
+| EMAX Bullet 12A | v0.21.0 | 2S | |
 | GOKU 406S 8bit 2-6S ESC | v0.18.1 | 4S | 48kHz, 96kHz tested on Flywoo Explorer LR DJI O3, Betaflight 4.3 DSHOT 300 bidirectional, no issues|
 | HIFIONRC 45A | v0.13 | 3S-6S |  |
 | iFlight SucceX-e 45A | v0.14 | 4s | pwm 48KHz, flying on a taycan, flywhoo f7 twin_g Betaflight 4.3, no tune flys beautiful. |
