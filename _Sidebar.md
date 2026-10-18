@@ -1,0 +1,1 @@
+48kHz, 96kHz tested on Flywoo Explorer LR DJI O3, Betaflight 4.3 DSHOT 300 bidirectional, no issues
